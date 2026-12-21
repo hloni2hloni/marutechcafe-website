@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV Typing &amp; Printing in Germiston | Maru Tech Cafe</title>
+<meta name="description" content="CV typing R20 a page, plus printing, copying and scanning at our Germiston counter. Walk in any day 08:00–20:00, or call 065 742 1060.">
+<link rel="canonical" href="https://marutechcafe.co.za/cv-and-documents-germiston/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Maru Tech Cafe">
+<meta property="og:title" content="CV Typing &amp; Printing in Germiston | Maru Tech Cafe">
+<meta property="og:description" content="Type, print and scan your CV at our Germiston counter. CV typing R20 a page. Open every day 08:00–20:00 — call 065 742 1060.">
+<meta property="og:url" content="https://marutechcafe.co.za/cv-and-documents-germiston/">
+<meta property="og:image" content="https://marutechcafe.co.za/img/services-light.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CV Typing &amp; Printing in Germiston | Maru Tech Cafe">
+<meta name="twitter:description" content="Type, print and scan your CV at our Germiston counter. CV typing R20 a page. Open daily 08:00–20:00.">
+<meta name="twitter:image" content="https://marutechcafe.co.za/img/services-light.png">
+<link rel="icon" type="image/png" href="/img/maru-logo.png">
+<style>
+  :root{
+    --maru:#9B0B0C; --maru-600:#b50f10; --maru-700:#7e0809; --maru-soft:#fbeef0;
+    --ink:#1a1a1f; --ink-2:#56565e; --muted:#7a7a83; --bg:#ffffff; --bg-soft:#f7f7f9;
+    --line:#eceef1; --card:#ffffff; --shadow:0 10px 30px -12px rgba(20,10,10,.18);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 1.5rem;}
+  ::selection{background:var(--maru);color:#fff;}
+
+  /* ═══ NAV ═══ */
+  .nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);}
+  .nav .wrap{display:flex;align-items:center;height:70px;gap:1.1rem;}
+  .brand{display:flex;align-items:center;gap:.65rem;font-weight:800;font-size:1.18rem;letter-spacing:-.2px;}
+  .brand img{height:40px;width:auto;border-radius:8px;}
+  .brand .sub{display:block;font-size:.6rem;font-weight:600;letter-spacing:1.7px;color:var(--muted);text-transform:uppercase;line-height:1;}
+  .nav-links{margin-left:auto;display:flex;align-items:center;gap:1.5rem;font-size:.9rem;font-weight:600;color:var(--ink-2);}
+  .nav-links a{transition:color .15s;}
+  .nav-links a:hover{color:var(--maru);}
+  .btn{display:inline-flex;align-items:center;gap:.45rem;background:var(--maru);color:#fff!important;padding:.72rem 1.45rem;border-radius:10px;font-weight:700;font-size:.93rem;border:none;cursor:pointer;box-shadow:0 8px 18px -8px rgba(155,11,12,.5);transition:transform .12s,box-shadow .2s,background .2s;}
+  .btn:hover{background:var(--maru-700);transform:translateY(-2px);box-shadow:0 12px 22px -8px rgba(155,11,12,.55);}
+  .btn--ghost{background:#fff;color:var(--ink)!important;box-shadow:none;border:1.4px solid var(--line);}
+  .btn--ghost:hover{background:var(--bg-soft);border-color:#d6d6de;}
+  .btn--lg{padding:.9rem 1.8rem;font-size:1rem;border-radius:12px;}
+
+  /* ═══ BREADCRUMB ═══ */
+  .crumbs{border-bottom:1px solid var(--line);background:#fff;}
+  .crumbs .wrap{padding:.62rem 1.5rem;}
+  .crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;font-size:.78rem;color:var(--muted);}
+  .crumbs li{display:flex;align-items:center;gap:.4rem;}
+  .crumbs li+li::before{content:"›";color:var(--muted);}
+  .crumbs a:hover{color:var(--maru);}
+  .crumbs [aria-current]{color:var(--ink-2);font-weight:600;}
+
+  /* ═══ HERO ═══ */
+  .hero{position:relative;background:var(--bg-soft);overflow:hidden;padding:0;}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;padding-top:3.2rem;padding-bottom:3.2rem;}
+  .hero-left{animation:heroIn .9s cubic-bezier(.22,.8,.3,1) .15s both;}
+  .hero-left .pill{display:inline-flex;align-items:center;gap:.5rem;background:var(--maru-soft);color:var(--maru);font-weight:700;font-size:.76rem;padding:.4rem .8rem;border-radius:99px;letter-spacing:.5px;}
+  .hero-left h1{font-size:clamp(2.1rem,4.6vw,3.2rem);font-weight:800;line-height:1.08;letter-spacing:-1px;margin:1rem 0 .95rem;}
+  .hero-left h1 em{font-style:normal;color:var(--maru);}
+  .hero-left p.lead{font-size:1.13rem;color:var(--ink-2);max-width:520px;margin-bottom:1.7rem;}
+  .hero-left .cta-row{display:flex;gap:.8rem;flex-wrap:wrap;}
+  .hero-left .tag{display:block;margin-top:1.3rem;color:var(--muted);font-size:.88rem;}
+  .hero-left .tag b{color:var(--ink);}
+  .hero-right{position:relative;}
+  .hero-right .img-shell{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);animation:heroIn .9s cubic-bezier(.22,.8,.3,1) .32s both;}
+  .hero-right img{width:100%;height:300px;object-fit:cover;}
+  .hero-right .float-chip{position:absolute;background:#fff;border-radius:12px;box-shadow:var(--shadow);padding:.7rem .95rem;display:flex;align-items:center;gap:.6rem;font-size:.8rem;font-weight:600;animation:floaty 3.4s ease-in-out infinite;}
+  .hero-right .fc1{left:-18px;top:22px;animation-delay:.2s;}
+  .hero-right .fc2{right:-14px;bottom:24px;animation-delay:.6s;}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+  @keyframes heroIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+
+  /* ═══ SECTION SHELL ═══ */
+  section{padding:4.2rem 0;}
+  .sec-head{max-width:660px;margin-bottom:2.4rem;}
+  .sec-head .kicker{color:var(--maru);font-weight:700;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;display:flex;align-items:center;gap:.6rem;}
+  .sec-head .kicker::before{content:"";width:26px;height:2px;background:var(--maru);border-radius:2px;}
+  .sec-head h2{font-size:clamp(1.6rem,3vw,2.1rem);font-weight:800;letter-spacing:-.6px;margin:.5rem 0 .7rem;}
+  .sec-head p{color:var(--muted);}
+
+  /* stagger reveal on scroll */
+  .rv{opacity:0;transform:translateY(30px);transition:opacity .7s cubic-bezier(.22,.8,.3,1),transform .7s cubic-bezier(.22,.8,.3,1);}
+  .rv.in{opacity:1;transform:none;}
+  .rv.d1{transition-delay:.05s}.rv.d2{transition-delay:.12s}.rv.d3{transition-delay:.19s}.rv.d4{transition-delay:.26s}.rv.d5{transition-delay:.33s}
+
+  /* ═══ SERVICES ═══ */
+  .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.1rem;}
+  .svc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:0 2px 8px rgba(20,10,10,.04);transition:transform .22s,box-shadow .25s,border-color .22s;}
+  .svc:hover{transform:translateY(-5px);box-shadow:0 18px 34px -16px rgba(155,11,12,.25);border-color:#f0d2d4;}
+  .svc .ic{font-size:1.7rem;width:52px;height:52px;display:grid;place-items:center;background:var(--maru-soft);border-radius:12px;}
+  .svc h3{font-size:1rem;margin:.8rem 0 .4rem;font-weight:700;}
+  .svc ul{list-style:none;margin-top:.3rem;}
+  .svc li{font-size:.85rem;color:var(--ink-2);padding:.22rem 0;display:flex;justify-content:space-between;gap:.6rem;}
+  .svc li b{color:var(--ink);font-weight:600;white-space:nowrap;}
+  .svc .sub{padding-top:.55rem;margin-top:.55rem;border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted);}
+  .price-note{font-size:.8rem;color:var(--muted);margin-top:1.1rem;}
+
+  /* ═══ STEPS ═══ */
+  .steps-band{background:var(--bg-soft);}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem;}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:0 2px 8px rgba(20,10,10,.04);}
+  .step .n{width:34px;height:34px;border-radius:99px;background:var(--maru-soft);color:var(--maru);font-weight:800;display:grid;place-items:center;font-size:.9rem;}
+  .step h3{font-size:1rem;margin:.75rem 0 .35rem;font-weight:700;}
+  .step p{font-size:.88rem;color:var(--ink-2);}
+
+  /* ═══ JOBS / PILOT BAND ═══ */
+  .pilot-band{background:linear-gradient(120deg,var(--maru) 0%,var(--maru-600) 45%,#c2382f 100%);color:#fff;padding:0;}
+  .pilot-band .wrap{padding:4rem 1.5rem;}
+  .pilot-band h2{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;letter-spacing:-.6px;max-width:640px;}
+  .pilot-band .lead{max-width:620px;margin-top:.8rem;font-size:1.02rem;color:rgba(255,255,255,.92);}
+  .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1rem;margin:2rem 0 .6rem;}
+  .fact{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:1.1rem;backdrop-filter:blur(4px);}
+  .fact strong{display:block;font-size:1.12rem;letter-spacing:-.2px;}
+  .fact span{font-size:.8rem;color:rgba(255,255,255,.85);}
+  .pilot-band .cta-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem;}
+  .pilot-band .btn{background:#fff;color:var(--maru)!important;box-shadow:0 8px 20px -6px rgba(0,0,0,.3);}
+  .pilot-band .btn--ghost{background:transparent;color:#fff!important;border:1.4px solid rgba(255,255,255,.6);box-shadow:none;}
+  .pilot-band .btn--ghost:hover{background:rgba(255,255,255,.12);}
+  .pilot-note{font-size:.78rem;color:rgba(255,255,255,.82);margin-top:1.2rem;max-width:640px;}
+
+  /* ═══ VISIT ═══ */
+  .visit .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start;}
+  .visit .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);}
+  .visit h3{font-size:1.02rem;font-weight:800;margin-bottom:.5rem;}
+  .visit p{font-size:.92rem;color:var(--ink-2);margin-bottom:.4rem;}
+  .visit .hours{font-weight:800;color:var(--ink);}
+  .visit .cta-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem;}
+
+  /* ═══ FOOTER ═══ */
+  footer{background:#fff;border-top:1px solid var(--line);padding:3rem 0 2.6rem;}
+  .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:2rem;}
+  footer h4{font-size:.78rem;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);margin-bottom:.9rem;}
+  footer p,footer a{font-size:.9rem;color:var(--ink-2);display:block;margin-bottom:.35rem;}
+  footer a:hover{color:var(--maru);}
+  .foot-bottom{margin-top:2.2rem;padding-top:1.4rem;border-top:1px solid var(--line);font-size:.82rem;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;}
+  .foot-logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;margin-bottom:1rem;}
+  .foot-logo img{height:38px;width:auto;border-radius:8px;}
+
+  @media(max-width:860px){
+    .nav-links{display:none;}
+    .hero .wrap{grid-template-columns:1fr;padding-top:2.4rem;}
+    .hero-right{order:2;}
+    .hero-right .img-shell img{height:240px;}
+    .hero-right .fc1{left:8px;top:10px;}
+    .hero-right .fc2{right:8px;bottom:10px;}
+    .visit .grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .cta-row{flex-direction:column;}
+    .cta-row .btn{width:100%;justify-content:center;}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["LocalBusiness", "InternetCafe"],
+      "@id": "https://marutechcafe.co.za/#org",
+      "name": "Maru Tech Cafe",
+      "alternateName": ["Maru", "Maru Cafe", "Maru Tech", "Maru Tech Cafe", "Maru Tech Systems", "MaruTechCafe"],
+      "url": "https://marutechcafe.co.za/",
+      "logo": "https://marutechcafe.co.za/img/maru-logo.png",
+      "image": "https://marutechcafe.co.za/img/services-light.png",
+      "telephone": "+27657421060",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop 7B, corner of Market and President Street",
+        "addressLocality": "Germiston",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "areaServed": ["Germiston", "Molefe", "Tshabatshaba", "Ekurhuleni"],
+      "openingHours": "Mo-Su 08:00-20:00",
+      "priceRange": "R",
+      "description": "Maru Tech Cafe is an internet cafe, print and document studio in Germiston. Services include CV typing, printing, copying, scanning, web design, hosting, business registration and business phone systems (PBX).",
+      "knowsAbout": ["CV typing", "Printing services", "Scanning services", "Document editing", "Business phone systems", "Point of sale systems", "Web design", "Business registration"],
+      "sameAs": [
+        "https://www.tiktok.com/@marutechcafe",
+        "https://www.youtube.com/@marutechcafe8828",
+        "https://web.facebook.com/marutechsystems/"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://marutechcafe.co.za/cv-and-documents-germiston/#service",
+      "name": "CV typing, printing and document services in Germiston",
+      "serviceType": "CV typing and document services",
+      "description": "CV typing at R20 a page, printing, copying, scanning, document editing and binding at the Maru Tech Cafe counter in Germiston.",
+      "provider": {"@id": "https://marutechcafe.co.za/#org"},
+      "areaServed": {"@type": "City", "name": "Germiston"},
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "ZAR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://marutechcafe.co.za/cv-and-documents-germiston/",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "CV typing",
+          "description": "CV typed at the counter, R20 a page."
+        }
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Counter prices",
+        "itemListElement": [
+          {"@type": "Offer", "priceCurrency": "ZAR", "price": "20", "itemOffered": {"@type": "Service", "name": "CV typing (per page)"}},
+          {"@type": "Offer", "priceCurrency": "ZAR", "price": "2", "itemOffered": {"@type": "Service", "name": "Black and white printing (single side, per page)"}},
+          {"@type": "Offer", "priceCurrency": "ZAR", "price": "10", "itemOffered": {"@type": "Service", "name": "Colour printing (per page)"}},
+          {"@type": "Offer", "priceCurrency": "ZAR", "price": "2", "itemOffered": {"@type": "Service", "name": "Black and white photocopy (per page)"}},
+          {"@type": "Offer", "priceCurrency": "ZAR", "price": "5", "itemOffered": {"@type": "Service", "name": "Scanning to email or USB"}},
+          {"@type": "Offer", "priceCurrency": "ZAR", "price": "35", "itemOffered": {"@type": "Service", "name": "Spiral binding"}}
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://marutechcafe.co.za/cv-and-documents-germiston/#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://marutechcafe.co.za/"},
+        {"@type": "ListItem", "position": 2, "name": "CV & documents Germiston", "item": "https://marutechcafe.co.za/cv-and-documents-germiston/"}
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://marutechcafe.co.za/cv-and-documents-germiston/#webpage",
+      "url": "https://marutechcafe.co.za/cv-and-documents-germiston/",
+      "name": "CV Typing & Printing in Germiston | Maru Tech Cafe",
+      "isPartOf": {"@id": "https://marutechcafe.co.za/#website"},
+      "about": {"@id": "https://marutechcafe.co.za/#org"},
+      "breadcrumb": {"@id": "https://marutechcafe.co.za/cv-and-documents-germiston/#breadcrumb"}
+    }
+  ]
+}
+</script>
+<script defer src="https://stats.marutechcafe.co.za/script.js" data-website-id="ce4b92b9-fe91-4478-92c1-2cf3c82ccb65"></script>
+</head>
+<body>
+
+<!-- Navigation -->
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <img src="/img/maru-logo.png" alt="Maru Tech Cafe logo">
+      <span>MARU<span style="color:var(--maru)">TECH</span>
+        <span class="sub">Internet Cafe · Document Studio</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="/#services">Services</a>
+      <a href="https://jobs.marutechcafe.co.za" target="_blank" rel="noopener">Jobs &amp; CVs</a>
+      <a href="https://b2b.marutechcafe.co.za" target="_blank" rel="noopener">Business</a>
+      <a href="https://learn.marutechcafe.co.za" target="_blank" rel="noopener">School Help</a>
+      <a href="/music/">Our Music</a>
+      <a href="#visit">Contact</a>
+      <a class="btn" href="https://jobs.marutechcafe.co.za" target="_blank" rel="noopener">Build My CV</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Breadcrumb -->
+<nav class="crumbs" aria-label="Breadcrumb">
+  <div class="wrap">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li><span aria-current="page">CV &amp; documents Germiston</span></li>
+    </ol>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-left">
+      <span class="pill">📍 Germiston · CV &amp; Document Studio</span>
+      <h1>CV typing and document services in <em>Germiston</em></h1>
+      <p class="lead">Bring your old CV, or just the details, and leave with a clean typed CV printed or emailed. We also copy, scan, edit and bind documents at the counter — no appointment, no online account needed.</p>
+      <div class="cta-row">
+        <a class="btn btn--lg" href="tel:+27657421060">📞 Call 065 742 1060</a>
+        <a class="btn btn--ghost btn--lg" href="#services">See counter prices</a>
+      </div>
+      <span class="tag"><b>Open 7 days · 08:00 – 20:00</b> — walk in at Shop 7B, corner of Market and President Street, Germiston</span>
+    </div>
+    <div class="hero-right">
+      <div class="img-shell"><img src="/img/services-light.png" alt="Printing, copying, scanning and CV typing services at the Maru Tech Cafe counter in Germiston" width="1024" height="768"></div>
+      <div class="float-chip fc1">📄 CV typing R20 / page</div>
+      <div class="float-chip fc2">🖨️ Print &amp; copy at the counter</div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="kicker">At the counter</div>
+      <h2>What we do with your CV and documents</h2>
+      <p>Typing, printing, copying, scanning, editing and binding — all done here in Germiston. Prices are the same counter prices published on our homepage.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc rv">
+        <div class="ic">📄</div>
+        <h3>CVs &amp; job documents</h3>
+        <ul>
+          <li><span>CV typing</span><b>R20 / page</b></li>
+          <li><span>School CVs</span><b>R20 / page</b></li>
+          <li><span>Document editing</span><b>R50 – R150</b></li>
+          <li><span>Bursary &amp; funding letters</span><b>ask staff</b></li>
+        </ul>
+        <div class="sub">Bring an old CV on paper, on a flash drive, or in your email — we work from what you have.</div>
+      </div>
+      <div class="svc rv d1">
+        <div class="ic">🖨️</div>
+        <h3>Printing &amp; copying</h3>
+        <ul>
+          <li><span>Print B/W (single side)</span><b>R2</b></li>
+          <li><span>Printing — Black &amp; White</span><b>R5 / page</b></li>
+          <li><span>Printing — Colour</span><b>R10 / page</b></li>
+          <li><span>Photocopy B/W</span><b>R2</b></li>
+          <li><span>Photocopy Colour</span><b>R8</b></li>
+          <li><span>Binding — spiral / hardcover</span><b>R35 / R60</b></li>
+          <li><span>Fax (per page)</span><b>R10</b></li>
+        </ul>
+      </div>
+      <div class="svc rv d2">
+        <div class="ic">🔍</div>
+        <h3>Scanning</h3>
+        <ul>
+          <li><span>Scan to Email</span><b>R5</b></li>
+          <li><span>Scan to USB</span><b>R5</b></li>
+          <li><span>Scan &amp; Email</span><b>R10</b></li>
+        </ul>
+        <div class="sub">Need your CV as a PDF for an online application? Ask us to scan and email it to you before you leave.</div>
+      </div>
+    </div>
+    <p class="price-note rv">Something not on this list — a bigger print run, printing on special paper, or a document we haven't mentioned? Ask at the counter or call 065 742 1060 and we'll tell you straight away whether we can do it and what it costs.</p>
+  </div>
+</section>
+
+<!-- How it works -->
+<section class="steps-band">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="kicker">Simple process</div>
+      <h2>How a CV gets done here</h2>
+      <p>Walk in during opening hours. You do not need to book and you do not need a computer at home.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv d1">
+        <div class="n">1</div>
+        <h3>Bring what you have</h3>
+        <p>An old CV, a school CV, a certificate, or just a list of your jobs written on paper. We work from that.</p>
+      </div>
+      <div class="step rv d2">
+        <div class="n">2</div>
+        <h3>We type and tidy it</h3>
+        <p>Your details get typed into a clean CV layout, with the spelling and structure sorted at the counter with you.</p>
+      </div>
+      <div class="step rv d3">
+        <div class="n">3</div>
+        <h3>Print, scan or email</h3>
+        <p>Take it away printed, bound if you want it bound, or scanned and emailed to you as a PDF for online applications.</p>
+      </div>
+    </div>
+    <p class="price-note rv">Prefer to build the CV yourself first? <a href="https://jobs.marutechcafe.co.za" target="_blank" rel="noopener" style="color:var(--maru);font-weight:700">Build it free on Maru Jobs →</a> then come in for printing and scanning.</p>
+  </div>
+</section>
+
+<!-- Pilot band -->
+<section class="pilot-band" id="pilot">
+  <div class="wrap">
+    <h2 class="rv">Job hunting? Learn the digital side of it in two weeks.</h2>
+    <p class="lead rv d1">Our ICT Academy pilot, the Digital Job-Search Toolkit, is a small-group course for first-time job seekers and anyone who needs help with online applications, CV structure and job-search confidence.</p>
+    <div class="facts">
+      <div class="fact rv d1"><strong>Digital Job-Search Toolkit</strong><span>Pilot course · Maru ICT Academy</span></div>
+      <div class="fact rv d2"><strong>4 sessions × 2 hours</strong><span>over 2 weeks</span></div>
+      <div class="fact rv d3"><strong>R399 once-off</strong><span>pilot price</span></div>
+      <div class="fact rv d4"><strong>8 seats</strong><span>first-come, first-served</span></div>
+    </div>
+    <div class="cta-row rv d2">
+      <a class="btn btn--lg" href="https://learn.marutechcafe.co.za/?utm_source=maru-site&amp;utm_medium=referral&amp;utm_campaign=academy_r399_pilot_2026_10&amp;utm_content=cv_documents_germiston" target="_blank" rel="noopener" data-umami-event="pilot-cta" data-umami-event-content="cv_documents_germiston">See the pilot &amp; enrol →</a>
+      <a class="btn btn--ghost btn--lg" href="tel:+27657421060">📞 Ask about it: 065 742 1060</a>
+    </div>
+    <p class="pilot-note rv d3">Beginner-friendly — no computer needed to start; we guide you step by step at the cafe. A Certificate of Completion is included: it is an in-house Maru ICT Academy certificate of attendance and practical completion, not an NQF qualification and not SAQA/QCTO accredited. No job-placement guarantee is claimed.</p>
+  </div>
+</section>
+
+<!-- Visit -->
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="kicker">Find us</div>
+      <h2>Walk in, or call before you come</h2>
+      <p>We are in Germiston, open every day. If you are not sure whether we can do what you need, phone first — it takes a minute.</p>
+    </div>
+    <div class="grid">
+      <div class="card rv d1">
+        <h3>Maru Tech Cafe · Germiston</h3>
+        <p>Shop 7B, corner of Market and President Street<br>Germiston, Gauteng</p>
+        <p class="hours" style="margin-top:.9rem">Monday – Sunday · 08:00 – 20:00</p>
+        <div class="cta-row">
+          <a class="btn" href="tel:+27657421060">📞 065 742 1060</a>
+          <a class="btn btn--ghost" href="https://wa.me/27657421060" target="_blank" rel="noopener">💬 WhatsApp us</a>
+        </div>
+      </div>
+      <div class="card rv d2">
+        <h3>Other numbers</h3>
+        <p>Landline: <a href="tel:+27105022533" style="color:var(--maru);font-weight:700">010 502 2533</a></p>
+        <p style="margin-top:.6rem">Not in Germiston? Our online CV builder works from anywhere in South Africa — <a href="https://jobs.marutechcafe.co.za" target="_blank" rel="noopener" style="color:var(--maru);font-weight:700">jobs.marutechcafe.co.za</a>.</p>
+        <p style="margin-top:.6rem">Looking for something else we do — printing for your business, a website, a business number? <a href="/#services" style="color:var(--maru);font-weight:700">See all services on the main site →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><img src="/img/maru-logo.png" alt="Maru Tech Cafe">MARU<span style="color:var(--maru)">TECH</span></div>
+        <p>Internet cafe &amp; document studio, Germiston.<br>Printing · scanning · CVs · web · business services.</p>
+        <p style="margin-top:.7rem"><a href="tel:+27105022533">📞 010 502 2533</a></p>
+        <p><a href="https://wa.me/27657421060" target="_blank" rel="noopener">💬 WhatsApp: 065 742 1060</a></p>
+      </div>
+      <div>
+        <h4>Our Sites</h4>
+        <a href="https://jobs.marutechcafe.co.za" target="_blank" rel="noopener">Jobs &amp; CVs</a>
+        <a href="https://b2b.marutechcafe.co.za" target="_blank" rel="noopener">Business &amp; Quotes</a>
+        <a href="https://learn.marutechcafe.co.za" target="_blank" rel="noopener">ICT Academy</a>
+        <a href="https://pbx.marutechcafe.co.za" target="_blank" rel="noopener">Business Phone System</a>
+        <a href="https://pos.marutechcafe.co.za" target="_blank" rel="noopener">POS</a>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <p>Monday – Sunday</p>
+        <p><b style="color:var(--ink)">08:00 – 20:00</b></p>
+      </div>
+      <div>
+        <h4>On this page</h4>
+        <a href="#services">CV &amp; document prices</a>
+        <a href="#pilot">ICT Academy pilot</a>
+        <a href="https://jobs.marutechcafe.co.za" target="_blank" rel="noopener">Free CV Builder</a>
+        <a href="/#services">All Maru services</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="yr"></span> Maru Tech Cafe. All rights reserved.</span>
+      <span>MARU tech systems · Internet Cafe &amp; Document Studio</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  /* Scroll-reveal animations */
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

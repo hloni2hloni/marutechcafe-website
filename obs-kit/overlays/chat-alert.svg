@@ -1,0 +1,7 @@
+<svg width="440" height="780" viewBox="0 0 440 780" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="440" height="780" rx="16" ry="16" fill="#1a1a1f" fill-opacity="0.47"/>
+  <rect x="0" y="0" width="440" height="780" rx="16" ry="16" fill="none" stroke="#eceef1" stroke-opacity="0.47" stroke-width="2"/>
+  <rect x="0" y="0" width="440" height="5" rx="2" ry="2" fill="#9B0B0C"/>
+  <circle cx="22" cy="26" r="6" fill="#9B0B0C"/>
+  <text x="40" y="34" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="22" font-weight="bold" fill="#e6e6ec" fill-opacity="0.9">CHAT / ALERTS</text>
+</svg>

@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Internet Cafe &amp; Printing Germiston | Maru Tech Cafe</title>
+<meta name="description" content="Internet cafe and print shop in Germiston: printing, scanning, CVs, web design, hosting, domains, business registration, WiFi and PBX. Call 010 502 2533.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Maru Tech Cafe">
+<meta property="og:title" content="Internet Cafe &amp; Printing Germiston | Maru Tech Cafe">
+<meta property="og:description" content="Printing, scanning, CVs, web design, hosting, business registration and internet in Germiston. Build your CV free and apply for jobs online.">
+<meta property="og:url" content="https://marutechcafe.co.za/">
+<meta property="og:image" content="https://marutechcafe.co.za/img/hero-light.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Internet Cafe &amp; Printing Germiston | Maru Tech Cafe">
+<meta name="twitter:description" content="Printing, scanning, CVs, web design, hosting, business registration and internet in Germiston.">
+<meta name="twitter:image" content="https://marutechcafe.co.za/img/hero-light.png">
+<link rel="icon" type="image/png" href="/img/maru-logo.png">
+<style>
+  :root{
+    --maru:#9B0B0C; --maru-600:#b50f10; --maru-700:#7e0809; --maru-soft:#fbeef0;
+    --ink:#1a1a1f; --ink-2:#56565e; --muted:#7a7a83; --bg:#ffffff; --bg-soft:#f7f7f9;
+    --line:#eceef1; --card:#ffffff; --shadow:0 10px 30px -12px rgba(20,10,10,.18);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 1.5rem;}
+  ::selection{background:var(--maru);color:#fff;}
+
+  /* ═══ SPLASH SCREEN ═══ */
+  #splash{position:fixed;inset:0;z-index:9999;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+  #splash .splash-ring{position:absolute;width:42vmin;height:42vmin;border-radius:50%;border:2px solid var(--maru-soft);opacity:0;}
+  #splash .splash-ring.r1{animation:ringOut 2.4s ease-out forwards;}
+  #splash .splash-ring.r2{animation:ringOut 2.4s ease-out .18s forwards;}
+  #splash .splash-ring.r3{animation:ringOut 2.4s ease-out .36s forwards;}
+  @keyframes ringOut{0%{transform:scale(.55);opacity:0}30%{opacity:.5}100%{transform:scale(1.7);opacity:0}}
+  #splash .splash-content{position:relative;text-align:center;animation:splashIn 1.1s cubic-bezier(.22,.8,.3,1) forwards;opacity:0;}
+  @keyframes splashIn{0%{transform:translateY(24px) scale(.94);opacity:0}60%{opacity:1}100%{transform:none;opacity:1}}
+  #splash .splash-logo{width:220px;height:auto;margin:0 auto;border-radius:18px;box-shadow:0 18px 40px -10px rgba(155,11,12,.35);animation:logoFloat 2.2s ease-in-out infinite;}
+  @keyframes logoFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  #splash .logo-word{font-size:2rem;font-weight:800;letter-spacing:-.5px;margin-top:1.1rem;color:var(--ink);}
+  #splash .logo-word span{color:var(--maru);}
+  #splash .logo-sub{color:var(--muted);font-size:.82rem;letter-spacing:2.4px;text-transform:uppercase;margin-top:.35rem;opacity:0;animation:fadeUp .8s ease .5s forwards;}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  #splash .splash-bar{width:150px;height:3px;background:var(--line);border-radius:99px;margin:1.4rem auto 0;overflow:hidden;}
+  #splash .splash-bar i{display:block;height:100%;width:0;background:var(--maru);border-radius:99px;animation:load 1.6s cubic-bezier(.4,0,.2,1) .15s forwards;}
+  @keyframes load{to{width:100%}}
+  /* when done: fade the splash out */
+  #splash.hide{transition:opacity .6s ease,visibility .6s;opacity:0;visibility:hidden;pointer-events:none;}
+
+  /* ═══ NAV ═══ */
+  .nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);}
+  .nav .wrap{display:flex;align-items:center;height:70px;gap:1.1rem;}
+  .brand{display:flex;align-items:center;gap:.65rem;font-weight:800;font-size:1.18rem;letter-spacing:-.2px;}
+  .brand img{height:40px;width:auto;border-radius:8px;}
+  .brand .sub{display:block;font-size:.6rem;font-weight:600;letter-spacing:1.7px;color:var(--muted);text-transform:uppercase;line-height:1;}
+  .nav-links{margin-left:auto;display:flex;align-items:center;gap:1.5rem;font-size:.9rem;font-weight:600;color:var(--ink-2);}
+  .nav-links a{transition:color .15s;}
+  .nav-links a:hover{color:var(--maru);}
+  .btn{display:inline-flex;align-items:center;gap:.45rem;background:var(--maru);color:#fff!important;padding:.72rem 1.45rem;border-radius:10px;font-weight:700;font-size:.93rem;border:none;cursor:pointer;box-shadow:0 8px 18px -8px rgba(155,11,12,.5);transition:transform .12s,box-shadow .2s,background .2s;}
+  .btn:hover{background:var(--maru-700);transform:translateY(-2px);box-shadow:0 12px 22px -8px rgba(155,11,12,.55);}
+  .btn--ghost{background:#fff;color:var(--ink)!important;box-shadow:none;border:1.4px solid var(--line);}
+  .btn--ghost:hover{background:var(--bg-soft);border-color:#d6d6de;}
+  .btn--lg{padding:.9rem 1.8rem;font-size:1rem;border-radius:12px;}
+
+  /* ═══ HERO ═══ */
+  .hero{position:relative;background:var(--bg-soft);overflow:hidden;padding:0;}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;padding-top:3.2rem;padding-bottom:3.2rem;}
+  .hero-left{animation:heroIn .9s cubic-bezier(.22,.8,.3,1) .15s both;}
+  .hero-left .pill{display:inline-flex;align-items:center;gap:.5rem;background:var(--maru-soft);color:var(--maru);font-weight:700;font-size:.76rem;padding:.4rem .8rem;border-radius:99px;letter-spacing:.5px;}
+  .hero-left h1{font-size:clamp(2.1rem,4.6vw,3.2rem);font-weight:800;line-height:1.08;letter-spacing:-1px;margin:1rem 0 .95rem;}
+  .hero-left h1 em{font-style:normal;color:var(--maru);}
+  .hero-left p.lead{font-size:1.13rem;color:var(--ink-2);max-width:520px;margin-bottom:1.7rem;}
+  .hero-left .cta-row{display:flex;gap:.8rem;flex-wrap:wrap;}
+  .hero-left .tag{display:block;margin-top:1.3rem;color:var(--muted);font-size:.88rem;}
+  .hero-left .tag b{color:var(--ink);}
+  .hero-right{position:relative;}
+  .hero-right .img-shell{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);animation:heroIn .9s cubic-bezier(.22,.8,.3,1) .32s both;}
+  .hero-right img{width:100%;height:300px;object-fit:cover;}
+  .hero-right .float-chip{position:absolute;background:#fff;border-radius:12px;box-shadow:var(--shadow);padding:.7rem .95rem;display:flex;align-items:center;gap:.6rem;font-size:.8rem;font-weight:600;animation:floaty 3.4s ease-in-out infinite;}
+  .hero-right .fc1{left:-18px;top:22px;animation-delay:.2s;}
+  .hero-right .fc2{right:-14px;bottom:24px;animation-delay:.6s;}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+  @keyframes heroIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+
+  /* ═══ SECTION SHELL ═══ */
+  section{padding:4.2rem 0;}
+  .sec-head{max-width:660px;margin-bottom:2.4rem;}
+  .sec-head .kicker{color:var(--maru);font-weight:700;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;display:flex;align-items:center;gap:.6rem;}
+  .sec-head .kicker::before{content:"";width:26px;height:2px;background:var(--maru);border-radius:2px;}
+  .sec-head h2{font-size:clamp(1.6rem,3vw,2.1rem);font-weight:800;letter-spacing:-.6px;margin:.5rem 0 .7rem;}
+  .sec-head p{color:var(--muted);}
+
+  /* stagger reveal on scroll */
+  .rv{opacity:0;transform:translateY(30px);transition:opacity .7s cubic-bezier(.22,.8,.3,1),transform .7s cubic-bezier(.22,.8,.3,1);}
+  .rv.in{opacity:1;transform:none;}
+  .rv.d1{transition-delay:.05s}.rv.d2{transition-delay:.12s}.rv.d3{transition-delay:.19s}.rv.d4{transition-delay:.26s}.rv.d5{transition-delay:.33s}
+
+  /* ═══ SERVICES ═══ */
+  .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.1rem;}
+  .svc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:0 2px 8px rgba(20,10,10,.04);transition:transform .22s,box-shadow .25s,border-color .22s;}
+  .svc:hover{transform:translateY(-5px);box-shadow:0 18px 34px -16px rgba(155,11,12,.25);border-color:#f0d2d4;}
+  .svc .ic{font-size:1.7rem;width:52px;height:52px;display:grid;place-items:center;background:var(--maru-soft);border-radius:12px;}
+  .svc h3{font-size:1rem;margin:.8rem 0 .4rem;font-weight:700;}
+  .svc ul{list-style:none;margin-top:.3rem;}
+  .svc li{font-size:.85rem;color:var(--ink-2);padding:.22rem 0;display:flex;justify-content:space-between;gap:.6rem;}
+  .svc li b{color:var(--ink);font-weight:600;white-space:nowrap;}
+  .svc .sub{padding-top:.55rem;margin-top:.55rem;border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted);}
+
+  /* ═══ JINGLE CARD ═══ */
+  .jingle-band{padding:2.2rem 0 0;}
+  .jingle-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.3rem;display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap;box-shadow:var(--shadow);}
+  .jingle-txt{display:flex;flex-direction:column;gap:.15rem;flex:1;min-width:220px;}
+  .jingle-txt strong{font-weight:800;}
+  .jingle-txt span{font-size:.85rem;color:var(--muted);}
+  .jingle audio{flex:1;min-width:260px;}
+/* ═══ PBX BAND ═══ */
+  .pbx-band{background:var(--bg-soft);}
+  .pbx-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem;}
+  .pbx{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;position:relative;transition:transform .22s,box-shadow .25s;}
+  .pbx:hover{transform:translateY(-5px);box-shadow:0 18px 34px -16px rgba(155,11,12,.25);}
+  .pbx .tier-name{font-weight:800;font-size:1.05rem;}
+  .pbx .price{font-size:2rem;font-weight:800;color:var(--maru);margin:.4rem 0 .1rem;}
+  .pbx .price small{font-size:.85rem;font-weight:600;color:var(--muted);}
+  .pbx .split{font-size:.78rem;color:var(--muted);border-top:1px dashed var(--line);margin:.6rem 0 .8rem;padding-top:.6rem;}
+  .pbx ul{list-style:none;}
+  .pbx li{font-size:.85rem;color:var(--ink-2);padding:.24rem 0 .24rem 1.4rem;position:relative;}
+  .pbx li::before{content:"✓";position:absolute;left:0;color:var(--maru);font-weight:700;}
+  .pbx.best{background:linear-gradient(140deg,var(--maru) 0%,var(--maru-600) 70%,#c2382f 100%);border:none;color:#fff;}
+  .pbx.best .price{color:#fff;}
+  .pbx.best .price small{color:rgba(255,255,255,.8);}
+  .pbx.best .split{color:rgba(255,255,255,.85);border-color:rgba(255,255,255,.35);}
+  .pbx.best li{color:rgba(255,255,255,.92);}
+  .pbx.best li::before{color:#ffd9d9;}
+  .pbx .badge{position:absolute;top:-12px;right:14px;background:#fff;color:var(--maru);font-size:.68rem;font-weight:800;padding:.3rem .7rem;border-radius:99px;letter-spacing:.6px;box-shadow:var(--shadow);}
+  .pbx-note{font-size:.8rem;color:var(--muted);margin-top:1rem;}
+  .pbx-band .sec-head{display:flex;gap:1.5rem;align-items:center;max-width:820px;}
+  .pbx-band .sec-head img{width:98px;height:98px;border-radius:20px;background:#fff;padding:.5rem;box-shadow:var(--shadow);flex-shrink:0;}
+  @media(max-width:640px){.pbx-band .sec-head{flex-direction:column;align-items:flex-start;}}
+
+  /* ═══ JOBS BAND (light) ═══ */
+  .jobs-band{background:linear-gradient(120deg,var(--maru) 0%,var(--maru-600) 45%,#c2382f 100%);color:#fff;padding:0;}
+  .jobs-band .wrap{padding:4rem 1.5rem;}
+  .jobs-band h2{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;letter-spacing:-.6px;max-width:640px;animation:heroIn .8s both;}
+  .jobs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;margin:2rem 0 2.2rem;}
+  .jb{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:1.2rem;backdrop-filter:blur(4px);transition:transform .2s,background .2s;}
+  .jb:hover{transform:translateY(-4px);background:rgba(255,255,255,.18);}
+  .jb .ic{font-size:1.7rem;}
+  .jb h3{font-size:.98rem;margin:.4rem 0 .2rem;}
+  .jb p{font-size:.82rem;opacity:.9;}
+  .jobs-band .btn{background:#fff;color:var(--maru)!important;box-shadow:0 8px 20px -6px rgba(0,0,0,.3);}
+  .jobs-band .btn--ghost{background:transparent;color:#fff!important;border:1.4px solid rgba(255,255,255,.6);}
+  .jobs-band .btn--ghost:hover{background:rgba(255,255,255,.12);}
+
+  /* ═══ CONTACT CTA ═══ */
+  .cta{background:var(--bg-soft);text-align:center;}
+  .cta h2{font-size:clamp(1.6rem,3vw,2.1rem);font-weight:800;letter-spacing:-.6px;margin-bottom:.5rem;}
+  .cta p{color:var(--muted);margin-bottom:1.6rem;}
+  .cta .btn--lg{}
+
+  /* ═══ FOOTER ═══ */
+  footer{background:#fff;border-top:1px solid var(--line);padding:3rem 0 2.6rem;}
+  .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:2rem;}
+  footer h4{font-size:.78rem;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);margin-bottom:.9rem;}
+  footer p,footer a{font-size:.9rem;color:var(--ink-2);display:block;margin-bottom:.35rem;}
+  footer a:hover{color:var(--maru);}
+  .foot-bottom{margin-top:2.2rem;padding-top:1.4rem;border-top:1px solid var(--line);font-size:.82rem;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;}
+  .foot-logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;margin-bottom:1rem;}
+  .foot-logo img{height:38px;width:auto;border-radius:8px;}
+
+  @media(max-width:860px){
+    .nav-links{display:none;}
+    .hero .wrap{grid-template-columns:1fr;padding-top:2.4rem;}
+    .hero-right{order:2;}
+    .hero-right .img-shell img{height:240px;}
+    .hero-right .fc1{left:8px;top:10px;}
+    .hero-right .fc2{right:8px;bottom:10px;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .cta-row{flex-direction:column;}
+    .cta-row .btn{width:100%;justify-content:center;}
+  }
+</style>
+<link rel="canonical" href="https://marutechcafe.co.za/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Organization", "InternetCafe"],
+      "@id": "https://marutechcafe.co.za/#org",
+      "name": "Maru Tech Cafe",
+      "alternateName": ["Maru", "Maru Cafe", "Maru Tech", "Maru Tech Cafe", "Maru Tech Systems", "MaruTechCafe"],
+      "url": "https://marutechcafe.co.za/",
+      "logo": "https://marutechcafe.co.za/img/maru-logo.png",
+      "telephone": "+27657421060",
+      "areaServed": "South Africa",
+      "openingHours": "Mo-Su 08:00-20:00",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop 7B, corner of Market and President Street",
+        "addressLocality": "Germiston",
+        "addressRegion": "Gauteng",
+        "postalCode": "1401",
+        "addressCountry": "ZA"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -26.2180345,
+        "longitude": 28.1665274
+      },
+      "priceRange": "R",
+      "description": "Maru Tech Cafe is a South African internet cafe, print and document studio, and technology services company. Services include printing, scanning, CV writing, web design, hosting, business registration, business phone systems (PBX), point-of-sale systems, and an AI business assistant.",
+      "knowsAbout": ["Printing services", "Business phone systems", "Point of sale systems", "Web design", "Business registration"],
+      "sameAs": [
+        "https://www.tiktok.com/@marutechcafe",
+        "https://www.youtube.com/@marutechcafe8828",
+        "https://web.facebook.com/marutechsystems/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://marutechcafe.co.za/#website",
+      "url": "https://marutechcafe.co.za/",
+      "name": "Maru Tech Cafe",
+      "publisher": {"@id": "https://marutechcafe.co.za/#org"},
+      "description": "Maru Tech Cafe — printing, internet, CVs, web design, PBX phone systems and business services in South Africa."
+    }
+  ]
+}
+</script>
+<script defer src="https://stats.marutechcafe.co.za/script.js" data-website-id="ce4b92b9-fe91-4478-92c1-2cf3c82ccb65"></script></head>
+<body>
+
+<!-- ═══ SPLASH SCREEN ═══ -->
+<div id="splash" aria-hidden="true">
+  <div class="splash-ring r1"></div>
+  <div class="splash-ring r2"></div>
+  <div class="splash-ring r3"></div>
+  <div class="splash-content">
+    <img class="splash-logo" src="/img/maru-logo.png" alt="Maru Tech Cafe">
+    <div class="logo-word">MARU<span>TECH</span></div>
+    <div class="logo-sub">Tech Systems · Internet Cafe</div>
+    <div class="splash-bar"><i></i></div>
+  </div>
+</div>
+
+<!-- Navigation -->
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <img src="/img/maru-logo.png" alt="Maru Tech Cafe logo">
+      <span>MARU<span style="color:var(--maru)">TECH</span>
+        <span class="sub">Internet Cafe · Document Studio</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="https://jobs.marutechcafe.co.za" target="_blank" rel="noopener">Jobs &amp; CVs</a>
+      <a href="https://b2b.marutechcafe.co.za" target="_blank" rel="noopener">Business</a>
+      <a href="https://learn.marutechcafe.co.za" target="_blank" rel="noopener">School Help</a>
+      <a href="/music/">Our Music</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="https://jobs.marutechcafe.co.za" target="_blank" rel="noopener">Build My CV</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-left">
+      <span class="pill">🖨️ Internet Cafe · Print Shop · Tech Services</span>
+      <h1>Everything you need, <em>done right here.</em></h1>
+      <p class="lead">Print, scan, copy, build your CV and apply for jobs — plus web design, hosting, business registration and fast internet. Walk in, we handle it while you wait.</p>
+      <div class="cta-row">
+        <a class="btn btn--lg" href="https://jobs.marutechcafe.co.za" target="_blank" rel="noopener">Build My CV Free →</a>
+        <a class="btn btn--ghost btn--lg" href="#services">See Services</a>
+      </div>
+      <span class="tag"><b>Open 7 days · 08:00 – 20:00</b> — build CVs free at jobs.marutechcafe.co.za</span>
+    </div>
+    <div class="hero-right">
+      <div class="img-shell"><img src="/img/hero-light.png" alt="Maru Tech Cafe — bright, modern internet cafe and print studio"></div>
+      <div class="float-chip fc1">🖨️ Print &amp; Copy</div>
+      <div class="float-chip fc2">📄 CVs Free Online</div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="kicker">What we do</div>
+      <h2>Printing, documents &amp; digital services</h2>
+      <p>Transparent prices at the counter. Walk in, tell us what you need — we handle the rest.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc rv">
+        <div class="ic">🖨️</div>
+        <h3>Printing &amp; Copying</h3>
+        <ul>
+          <li><span>Printing — Black &amp; White</span><b>R5 / page</b></li>
+          <li><span>Printing — Colour</span><b>R10 / page</b></li>
+          <li><span>Print B/W (single side)</span><b>R2</b></li>
+          <li><span>Photocopy B/W</span><b>R2</b></li>
+          <li><span>Photocopy Colour</span><b>R8</b></li>
+          <li><span>Binding (spiral / hardcover)</span><b>R35 / R60</b></li>
+          <li><span>Fax (per page)</span><b>R10</b></li>
+        </ul>
+      </div>
+      <div class="svc rv d1">
+        <div class="ic">🔍</div>
+        <h3>Scanning</h3>
+        <ul>
+          <li><span>Scan to Email</span><b>R5</b></li>
+          <li><span>Scan to USB</span><b>R5</b></li>
+          <li><span>Scan &amp; Email</span><b>R10</b></li>
+        </ul>
+        <div class="sub"><b>💼 Documents &amp; Admin</b></div>
+        <ul>
+          <li><span>CV Typing</span><b>R20 / page</b></li>
+          <li><span>Document Editing</span><b>R50–150</b></li>
+          <li><span>Business Registration</span><b>R600</b></li>
+          <li><span>SARS Profile / Returns</span><b>R50–100</b></li>
+          <li><span>School Application</span><b>R50</b></li>
+        </ul>
+      </div>
+      <div class="svc rv d2">
+        <div class="ic">🌐</div>
+        <h3>Websites &amp; Business</h3>
+        <ul>
+          <li><span>Website Design</span><b>R1 500+</b></li>
+          <li><span>Domain (.co.za / .com)</span><b>R150+ / yr</b></li>
+          <li><span>Web Hosting</span><b>R99–399</b></li>
+          <li><span>SSL Certificate</span><b>R250</b></li>
+          <li><span>Business Email</span><b>R30 / mo</b></li>
+          <li><span>Website Maintenance</span><b>R350</b></li>
+        </ul>
+      </div>
+      <div class="svc rv d3">
+        <div class="ic">📶</div>
+        <h3>Internet &amp; WiFi</h3>
+        <ul>
+          <li><span>Internet — 30 min</span><b>R10</b></li>
+          <li><span>Internet — 1 hour</span><b>R15</b></li>
+          <li><span>Internet — Day pass</span><b>R50</b></li>
+          <li><span>WiFi Voucher — Daily</span><b>R20</b></li>
+          <li><span>WiFi Voucher — Weekly</span><b>R80</b></li>
+          <li><span>WiFi Voucher — Monthly</span><b>R250</b></li>
+          <li><span>Gaming / PC use</span><b>R20–30</b></li>
+        </ul>
+      </div>
+      <div class="svc rv d4">
+        <div class="ic">🔧</div>
+        <h3>Devices &amp; Installations</h3>
+        <ul>
+          <li><span>Windows Installation</span><b>R200</b></li>
+          <li><span>Office Software</span><b>R150</b></li>
+          <li><span>Phone Unlock</span><b>R50</b></li>
+          <li><span>Screen Protector Install</span><b>R50</b></li>
+          <li><span>SIM Card Registration</span><b>R25</b></li>
+          <li><span>Laptop Accessories</span><b>from R80</b></li>
+        </ul>
+      </div>
+      <div class="svc rv d5">
+        <div class="ic">🎓</div>
+        <h3>School &amp; Learners</h3>
+        <ul>
+          <li><span>School CVs</span><b>R20 / page</b></li>
+          <li><span>Essays &amp; Assignments</span><b>ask staff</b></li>
+          <li><span>Bursary &amp; Funding Letters</span><b>ask staff</b></li>
+          <li><span>Project Posters</span><b>ask staff</b></li>
+        </ul>
+        <div class="sub">See <a href="https://learn.marutechcafe.co.za" target="_blank" rel="noopener" class="brand-link">learn.marutechcafe.co.za →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Maru jingles -->
+<section class="jingle-band" id="jingle">
+  <div class="wrap">
+    <div class="jingle-card rv">
+      <div class="jingle-txt">
+        <strong>&#127925; Hear the Maru jingle</strong>
+        <span>Our own track — made right here for the Maru family.</span>
+      </div>
+      <audio controls preload="none" src="/media/maru-jingle.mp3"></audio>
+    </div>
+    <div class="jingle-card rv">
+      <div class="jingle-txt">
+        <strong>&#127925; Maru, E Molemo — Sesotho</strong>
+        <span>Maru e molemo — the Maru groove in Sesotho.</span>
+      </div>
+      <audio controls preload="none" src="/media/Maru%2C%20E%20Molemo.mp3"></audio>
+    </div>
+    <div class="jingle-card rv">
+      <div class="jingle-txt">
+        <strong>&#127925; Woza ku-Maru — isiZulu</strong>
+        <span>Woza ku-Maru — come to Maru, in isiZulu.</span>
+      </div>
+      <audio controls preload="none" src="/media/Woza%20Ku-Maru.mp3"></audio>
+    </div>
+  </div>
+</section>
+
+<!-- PBX Care band -->
+<section class="pbx-band" id="pbx">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <img src="/img/pbx-logo.png" alt="Maru PBX logo">
+      <div>
+        <div class="kicker">For your business</div>
+        <h2>Your business number — on the phones your staff already have</h2>
+        <p>No apps. No installs. No battery drain. Maru hosts the switchboard and calls ring straight to your team's cellphones. Outgoing calls show your business number — not personal numbers.</p>
+      </div>
+    </div>
+    <div class="pbx-grid">
+      <div class="pbx rv d1">
+        <div class="tier-name">Basic PBX Care</div>
+        <div class="price">R599 <small>/mo ex VAT</small></div>
+        <div class="split">Switch trunk + number · R499 Maru hosting &amp; support</div>
+        <ul>
+          <li>Business number (010 range)</li>
+          <li>Up to 10 staff on their own phones</li>
+          <li>Calls ring staff cellphones</li>
+          <li>Outgoing calls show your business number</li>
+          <li>Voicemail &amp; call forwarding</li>
+        </ul>
+      </div>
+      <div class="pbx best rv d2">
+        <div class="badge">MOST POPULAR</div>
+        <div class="tier-name">Standard PBX Care</div>
+        <div class="price">R1 259 <small>/mo ex VAT</small></div>
+        <div class="split">Switch trunk + number · R899 Maru hosting &amp; support</div>
+        <ul>
+          <li>Everything in Basic</li>
+          <li>More staff &amp; channels</li>
+          <li>IVR — "press 1 for sales"</li>
+          <li>Time-based routing (after hours)</li>
+          <li>Priority support by Maru</li>
+        </ul>
+      </div>
+      <div class="pbx rv d3">
+        <div class="tier-name">Premium PBX Care</div>
+        <div class="price">R2 299 <small>/mo ex VAT</small></div>
+        <div class="split">Switch unlimited trunk · R1 299 Maru hosting &amp; support</div>
+        <ul>
+          <li>Everything in Standard</li>
+          <li>Unlimited trunk (4-channel)</li>
+          <li>Call queues &amp; ring groups</li>
+          <li>Proactive monitoring</li>
+          <li>Dedicated Maru support</li>
+        </ul>
+      </div>
+    </div>
+    <p class="cta-row rv d3" style="margin-top:1.8rem">
+      <a class="btn btn--lg" href="https://wa.me/27657421060" target="_blank" rel="noopener">💬 WhatsApp: 065 742 1060</a>
+      <a class="btn btn--ghost btn--lg" href="tel:0105022533">📞 010 502 2533</a>
+    </p>
+    <p class="pbx-note rv d3">Month-to-month, no long contract. Telecom billed directly by Switch Telecom; PBX hosting &amp; support billed by Maru Tech Systems. Prices exclude VAT.</p>
+  </div>
+</section>
+
+<!-- Jobs / CV band -->
+<section class="jobs-band" id="jobs">
+  <div class="wrap">
+    <h2 class="rv">Looking for a job? Build your CV free &amp; apply automatically.</h2>
+    <div class="jobs-grid">
+      <div class="jb rv d1">
+        <div class="ic">📄</div>
+        <h3>Free CV Builder</h3>
+        <p>Professional, ATS-optimised CVs online in minutes — free to create.</p>
+      </div>
+      <div class="jb rv d2">
+        <div class="ic">🔄</div>
+        <h3>Auto-Apply</h3>
+        <p>We match &amp; apply you to relevant roles across South Africa.</p>
+      </div>
+      <div class="jb rv d3">
+        <div class="ic">🏪</div>
+        <h3>Print at the counter</h3>
+        <p>Built at the cafe &amp; tracked to us — pay only R20/page when printing.</p>
+      </div>
+    </div>
+    <p class="cta-row">
+      <a class="btn btn--lg" href="https://jobs.marutechcafe.co.za" target="_blank" rel="noopener">Build My CV →</a>
+      <a class="btn btn--ghost btn--lg" href="https://b2b.marutechcafe.co.za" target="_blank" rel="noopener">Business quotes · b2b →</a>
+    </p>
+  </div>
+</section>
+
+<!-- Contact / CTA -->
+<section class="cta" id="contact">
+  <div class="wrap">
+    <h2 class="rv">Come in — let's get it done.</h2>
+    <p class="rv d1">Open every day 08:00 – 20:00. Walk in and we'll help with printing, documents, CVs, web &amp; business services.</p>
+    <p class="rv d2" style="margin-top:.9rem">
+      <a href="tel:0105022533" class="btn btn--ghost btn--lg">📞 Call us: 010 502 2533</a>
+      <a href="https://wa.me/27657421060" target="_blank" rel="noopener" class="btn btn--ghost btn--lg">💬 WhatsApp: 065 742 1060</a>
+    </p>
+    <a class="btn btn--lg rv d2" href="https://jobs.marutechcafe.co.za" target="_blank" rel="noopener">Start a CV Free →</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><img src="/img/maru-logo.png" alt="Maru Tech Cafe">MARU<span style="color:var(--maru)">TECH</span></div>
+        <p>Internet cafe &amp; document studio, South Africa.<br>Printing · scanning · CVs · web · business services.</p>
+        <p style="margin-top:.7rem"><a href="tel:0105022533">📞 010 502 2533</a></p>
+        <p><a href="https://wa.me/27657421060" target="_blank" rel="noopener">💬 WhatsApp: 065 742 1060</a></p>
+      </div>
+      <div>
+        <h4>Our Sites</h4>
+        <a href="https://jobs.marutechcafe.co.za" target="_blank" rel="noopener">Jobs &amp; CVs</a>
+        <a href="https://b2b.marutechcafe.co.za" target="_blank" rel="noopener">Business &amp; Quotes</a>
+        <a href="https://learn.marutechcafe.co.za" target="_blank" rel="noopener">School &amp; Learners</a>
+        <a href="https://pbx.marutechcafe.co.za" target="_blank" rel="noopener">Business Phone System</a>
+        <a href="https://pos.marutechcafe.co.za" target="_blank" rel="noopener">POS</a>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <p>Monday – Sunday</p>
+        <p><b style="color:var(--ink)">08:00 – 20:00</b></p>
+      </div>
+      <div>
+        <h4>Popular</h4>
+        <a href="#services">Printing</a>
+        <a href="https://jobs.marutechcafe.co.za" target="_blank" rel="noopener">Free CV Builder</a>
+        <a href="https://b2b.marutechcafe.co.za" target="_blank" rel="noopener">Website Design</a>
+        <a href="https://learn.marutechcafe.co.za" target="_blank" rel="noopener">School Help</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="yr"></span> Maru Tech Cafe. All rights reserved.</span>
+      <span>MARU tech systems · Internet Cafe &amp; Document Studio</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  /* Splash screen: hold briefly then fade out */
+  window.addEventListener('load', function(){
+    setTimeout(function(){
+      var s = document.getElementById('splash');
+      if(s) s.classList.add('hide');
+    }, 2100);
+  });
+  /* Fallback so splash never traps the page */
+  setTimeout(function(){
+    var s = document.getElementById('splash');
+    if(s && !s.classList.contains('hide')) s.classList.add('hide');
+  }, 4200);
+
+  /* Scroll-reveal animations */
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

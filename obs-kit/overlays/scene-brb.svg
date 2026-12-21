@@ -1,0 +1,18 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#9B0B0C" stop-opacity="0.32"/>
+      <stop offset="0.6" stop-color="#9B0B0C" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#9B0B0C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="#1a1a1f"/>
+  <rect width="1920" height="1080" fill="url(#glow)"/>
+  <image x="830" y="180" width="260" height="210" href="logo/maru-logo-white.png"/>
+  <text x="960" y="520" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="72" font-weight="bold" letter-spacing="26" fill="#ffffff">TECH CAFE</text>
+  <rect x="850" y="560" width="220" height="3" fill="#9B0B0C"/>
+  <text x="960" y="640" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="60" font-weight="bold" fill="#ffffff">WE'LL BE RIGHT BACK</text>
+  <text x="960" y="700" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="28" fill="#c8c8d0">Maru Tech Cafe</text>
+  <text x="960" y="740" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="28" fill="#c8c8d0">Back soon — printing, scanning, CVs, web &amp; business services</text>
+  <text x="960" y="1032" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="22" fill="#9696a0">marutechcafe.co.za</text>
+</svg>

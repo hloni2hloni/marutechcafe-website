@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maru Tech Cafe — OBS Kit v2 (Neon Dark-Glass)</title>
+<style>
+  :root {
+    --neon: #FF2E3A;
+    --maru: #9B0B0C;
+    --bg: #0B0C12;
+    --panel: #15161F;
+    --line: #26272F;
+    --hi: #FFFFFF;
+    --mid: #9AA0B4;
+    --low: #5D6273;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 40px 24px 80px;
+    font-family: 'Segoe UI', -apple-system, 'Helvetica Neue', Roboto, Arial, sans-serif;
+    background: var(--bg); color: var(--hi);
+  }
+  header { max-width: 1180px; margin: 0 auto 8px; }
+  h1 { font-size: 30px; margin: 0; letter-spacing: 0.5px; }
+  h1 span { color: var(--neon); }
+  .sub { color: var(--mid); margin: 8px 0 0; font-size: 15px; line-height: 1.5; }
+  .download {
+    display: inline-block; margin-top: 18px; padding: 12px 22px;
+    background: var(--neon); color: #fff; text-decoration: none;
+    border-radius: 8px; font-weight: 600; font-size: 15px;
+  }
+  .download:hover { background: #e8232f; }
+  .verdict {
+    margin: 22px auto 0; max-width: 1180px; padding: 14px 18px;
+    background: var(--panel); border-left: 4px solid var(--neon); border-radius: 8px;
+    font-size: 14px; line-height: 1.55; color: var(--mid);
+  }
+  .verdict b { color: #fff; }
+  section { max-width: 1180px; margin: 36px auto 0; }
+  h2 { font-size: 20px; margin: 0 0 4px; color: #fff; }
+  .note { color: var(--mid); font-size: 13px; margin: 0 0 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .card .cap { padding: 9px 12px; font-size: 12.5px; color: var(--mid); border-top: 1px solid var(--line); }
+  .card .cap b { color: #fff; }
+  .card img { display: block; width: 100%; height: auto; background: #000; }
+  .checker {
+    background-color: #1a1b24;
+    background-image:
+      linear-gradient(45deg, #23242e 25%, transparent 25%),
+      linear-gradient(-45deg, #23242e 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, #23242e 75%),
+      linear-gradient(-45deg, transparent 75%, #23242e 75%);
+    background-size: 26px 26px;
+    background-position: 0 0, 0 13px, 13px -13px, -13px 0;
+  }
+  .tag {
+    display: inline-block; padding: 2px 8px; border-radius: 4px;
+    background: rgba(255,46,58,0.15); color: var(--neon);
+    font-size: 11px; font-weight: 700; margin-left: 8px; letter-spacing: 0.5px;
+  }
+  a { color: #ff6b6e; }
+  code { background: #26272F; padding: 1px 5px; border-radius: 4px; font-size: 12px; }
+  footer { max-width: 1180px; margin: 40px auto 0; color: var(--low); font-size: 12.5px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Maru Tech Cafe <span>·</span> OBS Kit v2</h1>
+  <p class="sub">"Neon Dark-Glass" redesign + Gameplay scene. Scene collection + overlays for Kick —
+  OBS Studio 33, 1920×1080 @ 30 fps, phone as facecam + mic. v1 remains untouched at <code>/obs-kit/</code>.</p>
+  <a class="download" href="maru-obs-kit-v2.zip">Download maru-obs-kit-v2.zip</a>
+  <div class="verdict">
+    <b>5 scenes:</b> Starting Soon · Live · Gameplay · BRB · Ending. The new
+    <b>Gameplay</b> scene layers game capture (full-frame) with a 480×270 facecam PiP
+    bottom-right, top bar over the top, and an optional chat column on the right.
+    <b>Transport verdict: use USB</b> for the phone webcam (charges + stable frames).
+  </div>
+</header>
+
+<section>
+  <h2>Full-frame scenes</h2>
+  <p class="note">Opaque 1920×1080 backdrops (each also has an SVG source).</p>
+  <div class="grid">
+    <div class="card"><img src="overlays/scene-starting-soon.png" alt="Starting Soon"><div class="cap"><b>Starting Soon</b> — logo + wordmark + hero</div></div>
+    <div class="card"><img src="overlays/scene-brb.png" alt="BRB"><div class="cap"><b>BRB</b> — big neon "BRB" focal</div></div>
+    <div class="card"><img src="overlays/scene-ending.png" alt="Ending"><div class="cap"><b>Ending</b> — thanks + see you next stream</div></div>
+  </div>
+</section>
+
+<section>
+  <h2>Overlays <span class="tag">transparent PNG + SVG</span></h2>
+  <p class="note">Transparent (checkerboard) — drop onto the scene at the stated position.</p>
+  <div class="grid">
+    <div class="card"><div class="checker"><img src="overlays/top-bar.png" alt="Top Bar"></div><div class="cap"><b>Top Bar</b> — slim, logo left / handle right (1920×1080)</div></div>
+    <div class="card"><div class="checker"><img src="overlays/facecam-frame.png" alt="Facecam Frame"></div><div class="cap"><b>Facecam Frame</b> — 480×270 PiP + LIVE tag</div></div>
+    <div class="card"><div class="checker"><img src="overlays/lower-third.png" alt="Lower Third"></div><div class="cap"><b>Lower Third</b> — name + role, 2 lines (1280×300)</div></div>
+    <div class="card"><div class="checker"><img src="overlays/chat-alert.png" alt="Chat / Alert Panel"></div><div class="cap"><b>Chat / Alert Panel</b> — 360 px column</div></div>
+    <div class="card"><div class="checker"><img src="overlays/vignette.png" alt="Vignette"></div><div class="cap"><b>Vignette</b> — subtle, sits over gameplay</div></div>
+    <div class="card"><div class="checker"><img src="overlays/corner-accents.png" alt="Corner Accents"></div><div class="cap"><b>Corner Accents</b> — neon brackets, edges only</div></div>
+  </div>
+</section>
+
+<section>
+  <h2>Scene layout (Gameplay)</h2>
+  <p class="note">Layered order, bottom → top. Chat panel is off by default (toggle to show).</p>
+  <ol style="color:var(--mid); font-size:14px; line-height:1.9; padding-left:20px;">
+    <li><b style="color:#fff">Game Capture (relink)</b> — full-frame game</li>
+    <li><b style="color:#fff">Vignette</b> — subtle edges</li>
+    <li><b style="color:#fff">Corner Accents</b> — neon brackets</li>
+    <li><b style="color:#fff">Chat / Alerts (optional)</b> — 360 px right column (hidden by default)</li>
+    <li><b style="color:#fff">Phone Webcam (relink)</b> — 480×270 @ bottom-right</li>
+    <li><b style="color:#fff">Facecam Frame</b> — neon edge + LIVE tag over the webcam</li>
+    <li><b style="color:#fff">Top Bar</b> — logo + handle</li>
+    <li><b style="color:#fff">Mic (Phone)</b> — noise-suppressed phone mic</li>
+  </ol>
+</section>
+
+<footer>
+  Source names are stable so you can relink once and reuse across scenes.
+  Colours, fonts, spacing scale and safe-area rules: see <code>brand.md</code> in the zip.
+  Site: marutechcafe.co.za
+</footer>
+</body>
+</html>

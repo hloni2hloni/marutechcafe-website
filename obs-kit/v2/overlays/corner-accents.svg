@@ -1,0 +1,21 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+  <g stroke="#FF2E3A" stroke-width="3" fill="none" opacity="0.9">
+    <!-- top-left -->
+    <path d="M0 56 L0 0 L56 0" filter="url(#soft)" opacity="0.5"/>
+    <path d="M0 56 L0 0 L56 0"/>
+    <!-- top-right -->
+    <path d="M1864 0 L1920 0 L1920 56" filter="url(#soft)" opacity="0.5"/>
+    <path d="M1864 0 L1920 0 L1920 56"/>
+    <!-- bottom-left -->
+    <path d="M0 1024 L0 1080 L56 1080" filter="url(#soft)" opacity="0.5"/>
+    <path d="M0 1024 L0 1080 L56 1080"/>
+    <!-- bottom-right -->
+    <path d="M1864 1080 L1920 1080 L1920 1024" filter="url(#soft)" opacity="0.5"/>
+    <path d="M1864 1080 L1920 1080 L1920 1024"/>
+  </g>
+</svg>

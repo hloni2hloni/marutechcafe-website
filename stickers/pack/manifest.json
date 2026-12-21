@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Sharp sharp",
+    "file": "sticker-01-sharp-sharp.webp",
+    "animated": false,
+    "bytes": 13490
+  },
+  {
+    "name": "Eish",
+    "file": "sticker-02-eish.webp",
+    "animated": false,
+    "bytes": 9216
+  },
+  {
+    "name": "On my way",
+    "file": "sticker-03-on-my-way.webp",
+    "animated": false,
+    "bytes": 12792
+  },
+  {
+    "name": "Sold",
+    "file": "sticker-04-sold.webp",
+    "animated": false,
+    "bytes": 11096
+  },
+  {
+    "name": "R?",
+    "file": "sticker-05-r.webp",
+    "animated": false,
+    "bytes": 9158
+  },
+  {
+    "name": "Live now",
+    "file": "sticker-06-live-now.webp",
+    "animated": false,
+    "bytes": 10976
+  },
+  {
+    "name": "BRB",
+    "file": "sticker-07-brb.webp",
+    "animated": false,
+    "bytes": 10844
+  },
+  {
+    "name": "Loading...",
+    "file": "sticker-08-loading.webp",
+    "animated": false,
+    "bytes": 10386
+  },
+  {
+    "name": "Connection died",
+    "file": "sticker-09-connection-died.webp",
+    "animated": false,
+    "bytes": 12248
+  },
+  {
+    "name": "Coffee first",
+    "file": "sticker-10-coffee-first.webp",
+    "animated": false,
+    "bytes": 12350
+  },
+  {
+    "name": "Thanks!",
+    "file": "sticker-11-thanks.webp",
+    "animated": false,
+    "bytes": 11550
+  },
+  {
+    "name": "DM me",
+    "file": "sticker-12-dm-me.webp",
+    "animated": false,
+    "bytes": 9798
+  },
+  {
+    "name": "Sharp!",
+    "file": "sticker-13-sharp.webp",
+    "animated": false,
+    "bytes": 11852
+  },
+  {
+    "name": "PayID",
+    "file": "sticker-14-payid.webp",
+    "animated": false,
+    "bytes": 11092
+  },
+  {
+    "name": "Steam cup",
+    "file": "sticker-15-steam-cup.webp",
+    "animated": true,
+    "bytes": 26364
+  },
+  {
+    "name": "Buffering",
+    "file": "sticker-16-buffering.webp",
+    "animated": true,
+    "bytes": 50120
+  }
+]

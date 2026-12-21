@@ -1,0 +1,52 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0 L0 0 0 80" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="42%" r="60%">
+      <stop offset="0" stop-color="#FF2E3A" stop-opacity="0.22"/>
+      <stop offset="0.55" stop-color="#FF2E3A" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#FF2E3A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cornerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#9B0B0C" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#9B0B0C" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF2E3A"/>
+      <stop offset="1" stop-color="#9B0B0C"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#0B0C12"/>
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+  <rect width="1920" height="1080" fill="url(#glow)"/>
+  <ellipse cx="160" cy="120" rx="520" ry="360" fill="url(#cornerGlow)"/>
+  <ellipse cx="1760" cy="980" rx="520" ry="360" fill="url(#cornerGlow)"/>
+
+  <!-- corner brackets -->
+  <g stroke="#FF2E3A" stroke-width="3" fill="none" opacity="0.85">
+    <path d="M56 96 L56 56 L96 56"/>
+    <path d="M1824 56 L1864 56 L1864 96"/>
+    <path d="M56 984 L56 1024 L96 1024"/>
+    <path d="M1824 1024 L1864 1024 L1864 984"/>
+  </g>
+
+  <!-- logo + wordmark -->
+  <image x="760" y="120" width="400" height="323" href="logo/maru-logo-white.png"/>
+  <text x="960" y="560" text-anchor="middle" font-family="'Segoe UI','DejaVu Sans',sans-serif" font-size="66" font-weight="bold" letter-spacing="24" fill="#ffffff">TECH CAFE</text>
+
+  <!-- neon underline -->
+  <rect x="840" y="596" width="240" height="4" fill="#FF2E3A" filter="url(#soft)" opacity="0.7"/>
+  <path d="M840 596 L1068 596 L1080 584 L1080 600 L840 600 Z" fill="#9B0B0C"/>
+
+  <!-- hero -->
+  <text x="960" y="724" text-anchor="middle" font-family="'Segoe UI','DejaVu Sans',sans-serif" font-size="84" font-weight="bold" fill="#ffffff">STARTING SOON</text>
+  <text x="960" y="796" text-anchor="middle" font-family="'Segoe UI','DejaVu Sans',sans-serif" font-size="30" fill="#9AA0B4">Internet Cafe &amp; Document Studio</text>
+
+  <!-- footer -->
+  <text x="960" y="1000" text-anchor="middle" font-family="'Segoe UI','DejaVu Sans',sans-serif" font-size="22" letter-spacing="3" fill="#5D6273">LIVE ON KICK · marutechcafe.co.za</text>
+</svg>

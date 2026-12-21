@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maru Music | Songs by Maru Tech Cafe</title>
+<meta name="description" content="The Maru soundtrack: Get Hired Faster, Maru (We Build You Up), Dust On My Shoes, PHAMBILI and more. Original songs from Maru Tech Cafe — listen free.">
+<link rel="icon" type="image/png" href="/img/maru-logo.png">
+<link rel="canonical" href="https://marutechcafe.co.za/music/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Maru Tech Cafe">
+<meta property="og:url" content="https://marutechcafe.co.za/music/">
+<meta property="og:locale" content="en_ZA">
+<meta property="og:title" content="Maru Music — Our Songs">
+<meta property="og:description" content="The Maru soundtrack: Get Hired Faster, Maru (We Build You Up), Dust On My Shoes, PHAMBILI.">
+<meta property="og:image" content="https://marutechcafe.co.za/img/maru-logo.png">
+<meta property="og:image:alt" content="Maru Music">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Maru Music | Songs by Maru Tech Cafe">
+<meta name="twitter:description" content="Original Maru songs: Get Hired Faster, Maru (We Build You Up), Dust On My Shoes, PHAMBILI. Listen free.">
+<meta name="twitter:image" content="https://marutechcafe.co.za/img/maru-logo.png">
+<style>
+:root{
+  --maru:#9B0B0C; --maru-600:#b50f10; --maru-700:#7e0809; --maru-soft:#fbeef0;
+  --ink:#1a1a1f; --ink-2:#56565e; --muted:#7a7a83; --bg:#ffffff; --bg-soft:#f7f7f9;
+  --line:#eceef1; --card:#ffffff; --shadow:0 10px 30px -12px rgba(20,10,10,.18);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;}
+a{color:inherit;text-decoration:none;}
+img{max-width:100%;display:block;}
+.wrap{max-width:860px;margin:0 auto;padding:0 1.5rem;}
+::selection{background:var(--maru);color:#fff;}
+
+/* ═══ NAV ═══ */
+.nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);}
+.nav .wrap{display:flex;align-items:center;height:64px;gap:1rem;}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;letter-spacing:-.2px;margin-right:auto;}
+.brand img{height:36px;width:auto;border-radius:8px;}
+.brand .sub{display:block;font-size:.58rem;font-weight:600;letter-spacing:1.7px;color:var(--muted);text-transform:uppercase;line-height:1;}
+.nav a.home{font-weight:600;color:var(--ink-2);font-size:.95rem;}
+.nav a.home:hover{color:var(--maru);}
+
+/* ═══ HERO ═══ */
+.hero{padding:3.2rem 0 1.6rem;text-align:center;}
+.hero .kicker{display:inline-block;background:var(--maru-soft);color:var(--maru);font-size:.74rem;font-weight:700;letter-spacing:2.6px;text-transform:uppercase;padding:.4rem 1rem;border-radius:99px;margin-bottom:1.1rem;}
+.hero h1{font-size:2.3rem;font-weight:800;letter-spacing:-.6px;}
+.hero h1 span{color:var(--maru);}
+.hero p{color:var(--muted);max-width:520px;margin:.7rem auto 0;font-size:1rem;}
+
+/* ═══ NOW PLAYING ═══ */
+.player{position:sticky;top:64px;z-index:90;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:.9rem 0;}
+.now{display:flex;align-items:center;gap:.95rem;}
+.cover{width:58px;height:58px;border-radius:14px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.15rem;color:#fff;letter-spacing:-.3px;box-shadow:var(--shadow);}
+.cover.c1{background:linear-gradient(135deg,#9B0B0C,#e0524d);}
+.cover.c2{background:linear-gradient(135deg,#7e0809,#b50f10);}
+.cover.c3{background:linear-gradient(135deg,#4a3a2f,#8a6a4f);}
+.cover.c4{background:linear-gradient(135deg,#1d3557,#457b9d);}
+.now .t{flex:1;min-width:0;}
+.now .t .name{font-weight:700;font-size:.98rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.now .t .tag{font-size:.78rem;color:var(--muted);}
+.eq{display:flex;gap:2.5px;align-items:flex-end;height:16px;margin-top:.35rem;}
+.eq i{width:3px;background:var(--maru);border-radius:2px;height:4px;}
+.eq.play i{animation:eq .9s ease-in-out infinite;}
+.eq.play i:nth-child(2){animation-delay:.15s;}
+.eq.play i:nth-child(3){animation-delay:.3s;}
+.eq.play i:nth-child(4){animation-delay:.45s;}
+@keyframes eq{0%,100%{height:4px}50%{height:16px}}
+.btn-play{flex:0 0 auto;width:52px;height:52px;border-radius:50%;border:none;background:var(--maru);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow);transition:transform .15s ease,background .2s;}
+.btn-play:hover{background:var(--maru-600);transform:scale(1.05);}
+.btn-play:active{transform:scale(.96);}
+.dl{flex:0 0 auto;font-size:.8rem;font-weight:600;color:var(--ink-2);border:1px solid var(--line);border-radius:99px;padding:.45rem .85rem;transition:all .2s;}
+.dl:hover{border-color:var(--maru);color:var(--maru);}
+
+/* ═══ TRACKLIST ═══ */
+.list{padding:1.4rem 0 2.6rem;}
+.list h2{font-size:1.05rem;font-weight:800;letter-spacing:-.2px;margin-bottom:.9rem;color:var(--ink-2);}
+.grp{font-size:.72rem;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;color:var(--maru);margin:1.6rem 0 .6rem;}
+.grp:first-child{margin-top:0;}
+.track{display:flex;align-items:center;gap:1rem;padding:.95rem 1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.75rem;cursor:pointer;transition:all .18s ease;}
+.track:hover{border-color:var(--maru-soft);box-shadow:var(--shadow);transform:translateY(-1px);}
+.track.playing{border-color:var(--maru);background:var(--maru-soft);}
+.track .num{width:26px;text-align:center;font-weight:700;color:var(--muted);font-size:.9rem;}
+.track.playing .num{color:var(--maru);}
+.track .info{flex:1;min-width:0;}
+.track .info .name{font-weight:700;font-size:.98rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.track .info .tag{font-size:.78rem;color:var(--muted);}
+.track .dur{font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums;flex:0 0 auto;}
+.credit{text-align:center;color:var(--muted);font-size:.85rem;padding:0 0 2.4rem;}
+.credit a{color:var(--maru);font-weight:600;}
+.credit a:hover{text-decoration:underline;}
+
+/* ═══ FOOT ═══ */
+footer{border-top:1px solid var(--line);background:var(--bg-soft);padding:2rem 0 2.6rem;text-align:center;}
+footer .flogo{display:inline-flex;align-items:center;gap:.6rem;font-weight:800;margin-bottom:.6rem;}
+footer .flogo img{height:34px;border-radius:8px;}
+footer p{color:var(--muted);font-size:.85rem;max-width:420px;margin:0 auto;}
+footer .wa{display:inline-block;margin-top:1rem;background:var(--maru);color:#fff;font-weight:700;font-size:.9rem;padding:.65rem 1.4rem;border-radius:99px;transition:background .2s;}
+footer .wa:hover{background:var(--maru-600);}
+
+@media(max-width:560px){
+  .hero h1{font-size:1.85rem;}
+  .dl{display:none;}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <img src="/img/maru-logo.png" alt="Maru Tech Cafe">
+      <span>MARU<span style="color:var(--maru)">TECH</span><span class="sub">Tech Systems · Internet Cafe</span></span>
+    </a>
+    <a class="home" href="/">← Back to site</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="kicker">🎧 The Maru Soundtrack</div>
+    <h1>Our <span>Songs</span></h1>
+    <p>Original Maru tracks — press play, let it run. Made for the people we build up, in English, isiZulu and Sesotho.</p>
+  </div>
+</section>
+
+<div class="player">
+  <div class="wrap">
+    <div class="now">
+      <div class="cover c1" id="np-cover">♪</div>
+      <div class="t">
+        <div class="name" id="np-name">Choose a song</div>
+        <div class="tag" id="np-tag">4 tracks · original</div>
+        <div class="eq" id="np-eq"><i></i><i></i><i></i><i></i></div>
+      </div>
+      <button class="btn-play" id="play-btn" aria-label="Play or pause">▶</button>
+      <a class="dl" id="np-dl" href="#" download>Download</a>
+    </div>
+  </div>
+</div>
+
+<section class="list">
+  <div class="wrap">
+    <h2>Playlist</h2>
+    <div id="tracks"></div>
+  </div>
+</section>
+
+<p class="credit">All tracks composed for Maru Tech Cafe · <a href="https://learn.marutechcafe.co.za/?utm_source=music_page&utm_medium=web&utm_campaign=academy_r399_pilot_2026_10&utm_content=playlist" target="_blank" rel="noopener">Learn with the Academy →</a></p>
+
+<footer>
+  <div class="flogo"><img src="/img/maru-logo.png" alt=""> MARUTECH</div>
+  <p>Maru Tech Cafe · Internet Cafe, PBX &amp; Training — music made to move you forward.</p>
+  <a class="wa" href="https://wa.me/27657421060" target="_blank" rel="noopener">💬 WhatsApp us</a>
+</footer>
+
+<audio id="audio" preload="none"></audio>
+
+<script>
+const TRACKS = [
+  {file:"get-hired-faster.mp3",        name:"Get Hired Faster",             tag:"Amapiano anthem · the Academy track",   cls:"c1", cover:"GH", group:"new"},
+  {file:"maru-we-build-you-up.mp3",    name:"Maru (We Build You Up)",       tag:"SA house · the Maru anthem",            cls:"c2", cover:"M",  group:"new"},
+  {file:"dust-on-my-shoes.mp3",        name:"Dust On My Shoes",             tag:"Afro-soul · the journey song",          cls:"c3", cover:"D",  group:"new"},
+  {file:"phambili-always-forward.mp3", name:"PHAMBILI (Always Forward)",    tag:"isiZulu gqom · always forward",         cls:"c4", cover:"P",  group:"new"},
+  {file:"maru-hook-30s.mp3",           name:"Maru Hook (30s)",              tag:"The 30-second brand hook",              cls:"c1", cover:"M",  group:"vault"},
+  {file:"maru-e-molemo.mp3",           name:"Maru, E Molemo",               tag:"Sesotho groove · 'Maru, it's good'",    cls:"c2", cover:"ME", group:"vault"},
+  {file:"woza-ku-maru.mp3",            name:"Woza Ku-Maru",                 tag:"isiZulu amapiano · 'come to Maru'",     cls:"c3", cover:"W",  group:"vault"},
+  {file:"maru-original.mp3",           name:"Maru (Original Theme)",        tag:"The original Maru theme",               cls:"c4", cover:"M",  group:"vault"},
+  {file:"deep-amapiano-sesotho.mp3",   name:"Deep Amapiano (Sesotho)",      tag:"Deep amapiano · Sesotho",               cls:"c1", cover:"D",  group:"vault"},
+  {file:"jobs-beat-remix.mp3",         name:"Jobs Beat (Original Remix)",   tag:"Jobs campaign · original beat remix",   cls:"c2", cover:"J",  group:"vault"},
+  {file:"sgidongo.mp3",                name:"Sgidongo",                     tag:"Sgidongo beat",                         cls:"c3", cover:"S",  group:"vault"},
+  {file:"jobs-sgidongo.mp3",           name:"Jobs Sgidongo",                tag:"Jobs campaign · sgidongo",              cls:"c4", cover:"JS", group:"vault"}
+];
+const audio = document.getElementById("audio");
+let cur = -1;
+let hasPlayed = false;
+
+const fmt = s => { s = Math.round(s||0); return Math.floor(s/60) + ":" + String(s%60).padStart(2,"0"); };
+
+function render(){
+  const box = document.getElementById("tracks");
+  const labels = {new:"New This Week", vault:"From The Vault"};
+  let lastG = null, html = "";
+  TRACKS.forEach((t,i)=>{
+    if(t.group !== lastG){
+      html += `<div class="grp">${labels[t.group]}</div>`;
+      lastG = t.group;
+    }
+    html += `
+    <div class="track" data-i="${i}">
+      <div class="num">${String(i+1).padStart(2,"0")}</div>
+      <div class="info">
+        <div class="name">${t.name}</div>
+        <div class="tag">${t.tag}</div>
+      </div>
+      <div class="dur" id="dur-${i}">–:––</div>
+    </div>`;
+  });
+  box.innerHTML = html;
+  box.querySelectorAll(".track").forEach(el=>{
+    el.addEventListener("click", ()=>{ const idx = +el.dataset.i; hasPlayed ? play(idx) : load(idx); });
+  });
+  // durations once metadata loads
+  TRACKS.forEach((t,i)=>{
+    const a = new Audio("/music/" + t.file);
+    a.preload = "metadata";
+    a.addEventListener("loadedmetadata", ()=>{ document.getElementById("dur-"+i).textContent = fmt(a.duration); }, {once:true});
+  });
+}
+
+function setUI(i){
+  const t = TRACKS[i];
+  document.getElementById("np-cover").textContent = t.cover;
+  document.getElementById("np-cover").className = "cover " + t.cls;
+  document.getElementById("np-name").textContent = t.name;
+  document.getElementById("np-tag").textContent = t.tag;
+  document.getElementById("np-dl").href = "/music/" + t.file;
+  document.getElementById("np-dl").setAttribute("download", t.name + ".mp3");
+  document.querySelectorAll(".track").forEach(el=>el.classList.toggle("playing", +el.dataset.i === i));
+}
+
+function load(i){
+  cur = i; hasPlayed = true;
+  audio.src = "/music/" + TRACKS[i].file;
+  audio.play().catch(()=>{});
+  setUI(i);
+}
+function play(i){ i === cur && !audio.paused ? audio.pause() : load(i); }
+
+document.getElementById("play-btn").addEventListener("click", ()=>{
+  if(!hasPlayed){ load(0); return; }
+  audio.paused ? audio.play() : audio.pause();
+});
+audio.addEventListener("play", ()=>{
+  document.getElementById("play-btn").textContent = "⏸";
+  document.getElementById("np-eq").classList.add("play");
+});
+audio.addEventListener("pause", ()=>{
+  document.getElementById("play-btn").textContent = "▶";
+  document.getElementById("np-eq").classList.remove("play");
+});
+audio.addEventListener("ended", ()=>{
+  load((cur + 1) % TRACKS.length);
+});
+audio.addEventListener("error", ()=>{ setUI(-1); });
+
+render();
+</script>
+</body>
+</html>

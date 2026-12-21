@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maru Tech Cafe — OBS Kit Preview</title>
+<style>
+  :root {
+    --maru: #9B0B0C;
+    --ink: #1a1a1f;
+    --ink2: #56565e;
+    --line: #eceef1;
+    --bgsoft: #f7f7f9;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 32px 24px 64px;
+    font-family: 'Segoe UI', -apple-system, 'Helvetica Neue', Roboto, Arial, sans-serif;
+    background: #101014; color: #e8e8ec;
+  }
+  header { max-width: 1120px; margin: 0 auto 8px; }
+  h1 { font-size: 28px; margin: 0; }
+  h1 span { color: var(--maru); }
+  .sub { color: #9a9aa4; margin: 6px 0 0; font-size: 14px; }
+  .verdict {
+    margin: 20px auto 0; max-width: 1120px; padding: 14px 18px;
+    background: #1d1d24; border-left: 4px solid var(--maru); border-radius: 8px;
+    font-size: 14px; line-height: 1.5;
+  }
+  .verdict b { color: #fff; }
+  section { max-width: 1120px; margin: 32px auto 0; }
+  h2 { font-size: 19px; margin: 0 0 4px; color: #fff; }
+  .note { color: #9a9aa4; font-size: 13px; margin: 0 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+  .card { background: #1a1a20; border: 1px solid #26262e; border-radius: 10px; overflow: hidden; }
+  .card .cap { padding: 8px 12px; font-size: 12.5px; color: #c9c9d1; border-top: 1px solid #26262e; }
+  .card img { display: block; width: 100%; height: auto; background: #000; }
+  .checker {
+    background-color: #2a2a30;
+    background-image:
+      linear-gradient(45deg, #3a3a42 25%, transparent 25%),
+      linear-gradient(-45deg, #3a3a42 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, #3a3a42 75%),
+      linear-gradient(-45deg, transparent 75%, #3a3a42 75%);
+    background-size: 24px 24px;
+    background-position: 0 0, 0 12px, 12px -12px, -12px 0;
+  }
+  a { color: #ff6b6e; }
+  code { background: #26262e; padding: 1px 5px; border-radius: 4px; font-size: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Maru Tech Cafe <span>·</span> OBS Streaming Kit</h1>
+  <p class="sub">Scene collection + overlays for Kick — OBS Studio 33, 1920x1080 @ 30 fps, phone as webcam + mic.</p>
+  <div class="verdict">
+    <b>Transport verdict: use USB</b> (not Wi-Fi) for the phone webcam —
+    it charges the phone, keeps frames stable, and adds less latency.
+    Enable it: Settings → About phone → tap <b>Build number 7×</b> →
+    Developer Options → <b>USB debugging ON</b> → connect a <b>data cable</b> →
+    tap <b>Allow</b>. Full reasoning and Wi-Fi fallback in <code>README.md</code>.
+  </div>
+</header>
+
+<section>
+  <h2>Scenes</h2>
+  <p class="note">The four scenes in the collection. "Live" is a composite of the webcam placeholder plus the top bar, lower third and chat panel.</p>
+  <div class="grid">
+    <div class="card"><img src="overlays/scene-starting-soon.png" alt="Starting Soon"><div class="cap">Starting Soon — <code>scene-starting-soon.png</code></div></div>
+    <div class="card"><img src="preview/live-preview.png" alt="Live"><div class="cap">Live (composite) — webcam placeholder + overlays</div></div>
+    <div class="card"><img src="overlays/scene-brb.png" alt="BRB"><div class="cap">BRB — <code>scene-brb.png</code></div></div>
+    <div class="card"><img src="overlays/scene-ending.png" alt="Ending"><div class="cap">Ending — <code>scene-ending.png</code></div></div>
+  </div>
+</section>
+
+<section>
+  <h2>Overlays (transparent PNG)</h2>
+  <p class="note">Checkerboard = transparency. These are layered over the webcam in the Live scene.</p>
+  <div class="grid">
+    <div class="card checker"><img src="overlays/top-bar.png" alt="Top bar"><div class="cap">Top bar — <code>top-bar.png</code> (1920x1080)</div></div>
+    <div class="card checker"><img src="overlays/lower-third.png" alt="Lower third"><div class="cap">Lower third card — <code>lower-third.png</code></div></div>
+    <div class="card checker"><img src="overlays/chat-alert.png" alt="Chat panel"><div class="cap">Chat / alerts panel — <code>chat-alert.png</code></div></div>
+  </div>
+</section>
+
+<section>
+  <h2>Logo variants (transparent PNG)</h2>
+  <p class="note">Derived from the live site logo <a href="https://marutechcafe.co.za/img/maru-logo.png">marutechcafe.co.za/img/maru-logo.png</a>.</p>
+  <div class="grid">
+    <div class="card checker"><img src="overlays/logo/maru-logo-white.png" alt="Logo white"><div class="cap">White — <code>maru-logo-white.png</code></div></div>
+    <div class="card checker"><img src="overlays/logo/maru-logo-red.png" alt="Logo red"><div class="cap">Brand red #9B0B0C — <code>maru-logo-red.png</code></div></div>
+    <div class="card checker"><img src="overlays/logo/maru-logo-black.png" alt="Logo black"><div class="cap">Near-black — <code>maru-logo-black.png</code></div></div>
+  </div>
+</section>
+
+<section>
+  <h2>Files</h2>
+  <p class="note">Everything is in <code>maru-obs-kit.zip</code> — see <code>README.md</code> for install, relink, and Kick settings; <code>brand.md</code> for the exact palette, fonts and logo sources.</p>
+</section>
+</body>
+</html>
