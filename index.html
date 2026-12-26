@@ -9,63 +9,146 @@
 <meta property="og:type" content="website"><meta property="og:url" content="https://marutechcafe.co.za/">
 <meta property="og:image" content="https://marutechcafe.co.za/assets/art/home-printer.webp">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Print, scan and copy in Thokhoza", "url": "https://marutechcafe.co.za/", "description": "Walk in for documents, CVs and internet access. Open daily 08:00\u201320:00."}</script>
-<link rel="stylesheet" href="/assets/css/maru-3d.css"></head>
-<body><header><a href="/" aria-label="Maru Tech Cafe"><img src="/assets/maru-tech-systems.png" alt="Maru Tech Cafe"></a>
+<script>
+/* Splash once per tab visit; fail open if storage is unavailable. ?splash=1 replays it. */
+try{
+  if(new URLSearchParams(location.search).get('splash')==='1'){sessionStorage.removeItem('plug');}
+  if(sessionStorage.getItem('plug')){document.documentElement.classList.add('no-splash');}
+  else{sessionStorage.setItem('plug','1');}
+}catch(e){}
+</script>
+<link rel="stylesheet" href="/assets/css/maru-3d.css">
+<link rel="stylesheet" href="/assets/css/interactive.css">
+</head>
+<body>
+<!-- Plugging in splash: decorative, skippable, never blocks scroll or input -->
+<div id="splash" aria-hidden="true"><div class="splash-scene"><div>
+<img width="144" src="/assets/maru-tech-systems.png" alt="">
+<svg width="144" height="145" aria-hidden="true">
+<g fill="#7e0809"><path d="M237 570V-4Q237-68 154-68H130Q93-68 93-31V4" stroke="#7e0809" stroke-width="5" fill="none"/>
+<rect x="78" y="-7" width="30" height="35" rx="5"/><path d="M82 26h22v6H82z"/><path stroke="#f6f1ec" d="M86 5h14M86 10h14"/></g>
+<path stroke="#a50001" stroke-width="2" style="animation:spFlash .16s .45s both" d="M112 28l8-6m-7 11h10m-11 5 7 5"/>
+<path class="icon" style="--x:-46px;--y:38px" d="M2 0h12l5 5v15H2ZM13 0v6h6M6 10h9m-9 4h7"/>
+<path class="icon" style="--x:-9px;--y:-26px" d="M2 0h16v20H2ZM10 4a2 2 0 1 0 .1 0M6 13q4-6 8 0M6 16h8"/>
+<path class="icon" style="--x:146px;--y:6px" d="M0 6q10-9 20 0M3 10q7-6 14 0M6 14q4-4 8 0M10 18h.1"/>
+<path class="icon" style="--x:169px;--y:85px" d="M4 0h12v20H4ZM9 17h2"/>
+</svg>
+<i style="left:76px;top:64px;width:7px;height:7px"></i>
+<i style="left:87px;top:59px;width:5px;height:5px;animation-delay:.7s"></i>
+<i style="left:87px;top:70px;width:10px;height:11px;animation-delay:.8s"></i>
+<b>PRINT. CONNECT. COMMUNITY.</b></div></div></div>
+
+<header><a href="/" aria-label="Maru Tech Cafe"><img src="/assets/maru-tech-systems.png" alt="Maru Tech Cafe"></a>
 <nav><a href="/#services">Services</a><a href="/#branches">Branches</a><a href="/music/" >Music</a></nav></header>
-<main><section class="hero"><div><small>TECH · CONNECT · COMMUNITY</small>
-<h1>Print, scan and copy in Thokhoza</h1><p>Walk in for documents, CVs and internet access. Open daily 08:00–20:00.</p><nav><a class="primary" href="https://wa.me/27657421060">WhatsApp 065 742 1060</a><a href="tel:+27105022533">Call 010 502 2533</a></nav></div>
-<img src="/assets/art/home-printer.webp" srcset="/assets/art/home-printer-640.webp 640w, /assets/art/home-printer.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt=""></section>
-<section id="services"><h2>At the counter</h2><nav><a href="/cv-and-documents-thokhoza/">CVs and documents</a><a href="/internet-and-wifi/">Internet and WiFi</a><a href="https://b2b.marutechcafe.co.za">Business quotes</a><a href="https://learn.marutechcafe.co.za">School help</a></nav><details open><summary>Print, copy and scan</summary><div class="row"><span>Printing — Black &amp; White</span><b>R5 / page</b></div>
+
+<main>
+<section class="hero-stage" aria-labelledby="hero-title">
+<div>
+<small>TECH · CONNECT · COMMUNITY</small>
+<h1 id="hero-title">Print, scan and copy in Thokhoza</h1>
+<p>Walk in for documents, CVs and internet access. Open daily 08:00–20:00.</p>
+<div class="hero-actions"><a class="primary" href="https://wa.me/27657421060">WhatsApp 065 742 1060</a><a class="call" href="tel:+27105022533">Call 010 502 2533</a></div>
+</div>
+<div class="hero-stage-col">
+<div class="stage" id="stage">
+<img class="stage-still" id="stageStill" src="/assets/interactive/stage-services.webp" width="1200" height="900" alt="">
+<div id="stageMount"></div>
+<div class="stage-hits" aria-label="Tap a service">
+<button class="stage-hit" type="button" data-open="printer" aria-label="Print, copy and scan"></button>
+<button class="stage-hit" type="button" data-open="document" aria-label="Documents and admin"></button>
+<button class="stage-hit" type="button" data-open="wifi" aria-label="Internet and WiFi"></button>
+<button class="stage-hit" type="button" data-open="handset" aria-label="Maru PBX"></button>
+</div>
+</div>
+<div class="stage-controls" role="group" aria-label="Services">
+<button type="button" data-open="printer">Print, copy and scan</button>
+<button type="button" data-open="document">Documents and admin</button>
+<button type="button" data-open="wifi">Internet and WiFi</button>
+<button type="button" data-open="handset">Maru PBX</button>
+</div>
+<button class="motion-toggle" id="motionToggle" type="button" aria-pressed="false" hidden>Pause motion</button>
+</div>
+</section>
+
+<section id="services" aria-labelledby="prices-title">
+<h2 id="prices-title">At the counter</h2>
+<nav class="service-links" aria-label="Service pages"><a href="/cv-and-documents-thokhoza/">CVs and documents</a><a href="/internet-and-wifi/">Internet and WiFi</a><a href="https://b2b.marutechcafe.co.za">Business quotes</a><a href="https://learn.marutechcafe.co.za">School help</a></nav>
+
+<details id="d-print" open><summary>Print, copy and scan</summary>
+<div class="row"><span>Printing — Black &amp; White</span><b>R5 / page</b></div>
 <div class="row"><span>Printing — Colour</span><b>R10 / page</b></div>
-<div class="row"><span>Print B/W (single side)</span><b>R2</b></div>
+<div class="row"><span>Print B/W (single side)</span><b class="ask">Ask staff</b></div>
 <div class="row"><span>Photocopy B/W</span><b>R2</b></div>
-<div class="row"><span>Photocopy Colour</span><b>R8</b></div>
+<div class="row"><span>Photocopy Colour</span><b class="ask">Ask staff</b></div>
 <div class="row"><span>Binding spiral / hardcover</span><b>R35 / R60</b></div>
 <div class="row"><span>Fax (per page)</span><b>R10</b></div>
 <div class="row"><span>Scan to Email</span><b>R5</b></div>
 <div class="row"><span>Scan to USB</span><b>R5</b></div>
-<div class="row"><span>Scan &amp; Email</span><b>R10</b></div></details>
-<details ><summary>Documents and admin</summary><div class="row"><span>CV Typing</span><b>R20 / page</b></div>
+<div class="row"><span>Scan &amp; Email</span><b class="ask">Ask staff</b></div>
+</details>
+
+<details id="d-document"><summary>Documents and admin</summary>
+<div class="row"><span>CV Typing</span><b>R20 / page</b></div>
 <div class="row"><span>Document Editing</span><b>R50–150</b></div>
 <div class="row"><span>Business Registration</span><b>R600</b></div>
 <div class="row"><span>SARS Profile / Returns</span><b>R50–100</b></div>
-<div class="row"><span>School Application</span><b>R50</b></div></details>
-<details ><summary>Websites and hosting</summary><div class="row"><span>Website Design</span><b>R1 500+</b></div>
+<div class="row"><span>School Application</span><b>R50</b></div>
+</details>
+
+<details id="d-websites"><summary>Websites and hosting</summary>
+<div class="row"><span>Website Design</span><b>R1 500+</b></div>
 <div class="row"><span>Domain (.co.za / .com)</span><b>R150+ / yr</b></div>
 <div class="row"><span>Web Hosting</span><b>R99–399</b></div>
 <div class="row"><span>SSL Certificate</span><b>R250</b></div>
 <div class="row"><span>Business Email</span><b>R30 / mo</b></div>
-<div class="row"><span>Website Maintenance</span><b>R350</b></div></details>
-<details ><summary>Internet and WiFi</summary><div class="row"><span>Internet — 30 min</span><b>R10</b></div>
+<div class="row"><span>Website Maintenance</span><b>R350</b></div>
+</details>
+
+<details id="d-wifi"><summary>Internet and WiFi</summary>
+<div class="row"><span>Internet — 30 min</span><b>R10</b></div>
 <div class="row"><span>Internet — 1 hour</span><b>R15</b></div>
 <div class="row"><span>Internet — Day pass</span><b>R50</b></div>
 <div class="row"><span>WiFi Voucher — Daily</span><b>R20</b></div>
 <div class="row"><span>WiFi Voucher — Weekly</span><b>R80</b></div>
 <div class="row"><span>WiFi Voucher — Monthly</span><b>R250</b></div>
-<div class="row"><span>Gaming / PC use</span><b>R20–30</b></div></details>
-<details ><summary>Devices and installations</summary><div class="row"><span>Windows Installation</span><b>R200</b></div>
+<div class="row"><span>Gaming / PC use</span><b>R20–30</b></div>
+</details>
+
+<details id="d-devices"><summary>Devices and installations</summary>
+<div class="row"><span>Windows Installation</span><b>R200</b></div>
 <div class="row"><span>Office Software</span><b>R150</b></div>
 <div class="row"><span>Phone Unlock</span><b>R50</b></div>
 <div class="row"><span>Screen Protector Install</span><b>R50</b></div>
 <div class="row"><span>SIM Card Registration</span><b>R25</b></div>
-<div class="row"><span>Laptop Accessories</span><b>from R80</b></div></details>
-<details ><summary>School and learners</summary><div class="row"><span>School CVs</span><b>R20 / page</b></div>
-<div class="row"><span>Essays &amp; Assignments</span><b>ask staff</b></div>
-<div class="row"><span>Bursary &amp; Funding Letters</span><b>ask staff</b></div>
-<div class="row"><span>Project Posters</span><b>ask staff</b></div></details>
-</section><section><h2>Maru PBX</h2><p>Business calls ring on staff cellphones. Month-to-month, excluding VAT. Switch Telecom bills the trunk directly. Maru Tech Systems bills hosting and support.</p><div class="row"><span>Basic<br>Switch trunk + number · R499 Maru hosting and support</span><b>R599/mo ex VAT</b></div><div class="row"><span>Standard · MOST POPULAR<br>Switch trunk + number · R899 Maru hosting and support</span><b>R1 259/mo ex VAT</b></div><div class="row"><span>Premium<br>Switch unlimited trunk · R1 299 Maru hosting and support</span><b>R2 299/mo ex VAT</b></div><a href="https://pbx.marutechcafe.co.za">Explore Maru PBX</a></section>
+<div class="row"><span>Laptop Accessories</span><b>from R80</b></div>
+</details>
+
+<details id="d-school"><summary>School and learners</summary>
+<div class="row"><span>School CVs</span><b>R20 / page</b></div>
+<div class="row"><span>Essays &amp; Assignments</span><b class="ask">Ask staff</b></div>
+<div class="row"><span>Bursary &amp; Funding Letters</span><b class="ask">Ask staff</b></div>
+<div class="row"><span>Project Posters</span><b class="ask">Ask staff</b></div>
+</details>
+
+<details id="d-pbx"><summary>Maru PBX</summary>
+<p class="pbx-copy">Business calls ring on staff cellphones. Month-to-month, excluding VAT. Switch Telecom bills the trunk directly. Maru Tech Systems bills hosting and support.</p>
+<div class="row"><span>Basic<br><small>Switch trunk + number · R499 Maru hosting and support</small></span><b>R599/mo ex VAT</b></div>
+<div class="row"><span>Standard · MOST POPULAR<br><small>Switch trunk + number · R899 Maru hosting and support</small></span><b>R1 259/mo ex VAT</b></div>
+<div class="row"><span>Premium<br><small>Switch unlimited trunk · R1 299 Maru hosting and support</small></span><b>R2 299/mo ex VAT</b></div>
+<p class="pbx-link"><a href="https://pbx.marutechcafe.co.za">Explore Maru PBX</a></p>
+</details>
+</section>
+
 <section><h2>Looking for a job?</h2>Build your CV free and apply automatically.<nav><a href="https://jobs.marutechcafe.co.za">Build your CV free</a></nav></section>
-<section><h2>Maru jingle</h2><audio controls preload="none" aria-label="Maru jingle" src="/media/maru-jingle.mp3"></audio><span role="status"></span><a href="/music/">Our songs</a></section><section id="branches"><h2>Visit us in Thokhoza</h2>Open daily 08:00–20:00<p>8198 Molefe Street, Thokhoza, 1426<br>2008 Mabuya Street, Thokhoza, 1426</p></section><script>
-document.querySelectorAll('audio').forEach(track=>{
- const status=track.nextElementSibling;
- track.onplay=()=>document.querySelectorAll('audio').forEach(other=>{if(other!==track)other.pause()});
- track.onwaiting=()=>status.textContent='Loading…';
- track.onplaying=()=>status.textContent='';
- track.onerror=()=>{
-   status.innerHTML='<button class="error">Couldn’t load. Retry</button>';
-   status.firstChild.onclick=()=>{track.load();track.play().catch(()=>{})};
- };
-});
-</script></main>
-<footer><div><strong>Maru Tech Cafe</strong><nav><a  href="https://wa.me/27657421060">WhatsApp 065 742 1060</a><a href="tel:+27105022533">Call 010 502 2533</a><a href="mailto:marutechcafe@gmail.com">marutechcafe@gmail.com</a></nav><nav><a href="https://marutechcafe.co.za">marutechcafe.co.za</a><a href="https://pos.marutechcafe.co.za">pos</a><a href="https://jobs.marutechcafe.co.za">jobs</a><a href="https://learn.marutechcafe.co.za">learn</a><a href="https://b2b.marutechcafe.co.za">b2b</a><a href="https://mesh.marutechcafe.co.za">mesh</a></nav></div></footer>
+
+<section><h2>Maru jingle</h2><audio controls preload="none" aria-label="Maru jingle" src="/media/maru-jingle.mp3"></audio><span role="status"></span><a href="/music/">Our songs</a></section>
+
+<section id="branches"><h2>Visit us in Thokhoza</h2>Open daily 08:00–20:00<p>8198 Molefe Street, Thokhoza, 1426<br>2008 Mabuya Street, Thokhoza, 1426</p></section>
+</main>
+
+<footer><div><strong>Maru Tech Cafe</strong><nav><a href="https://wa.me/27657421060">WhatsApp 065 742 1060</a><a href="tel:+27105022533">Call 010 502 2533</a><a href="mailto:marutechcafe@gmail.com">marutechcafe@gmail.com</a></nav><nav><a href="https://marutechcafe.co.za">marutechcafe.co.za</a><a href="https://pos.marutechcafe.co.za">pos</a><a href="https://jobs.marutechcafe.co.za">jobs</a><a href="https://learn.marutechcafe.co.za">learn</a><a href="https://b2b.marutechcafe.co.za">b2b</a><a href="https://mesh.marutechcafe.co.za">mesh</a></nav></div></footer>
+
+
+<script src="/assets/js/stage-data.js" defer></script>
+<script src="/assets/js/interactive.js" defer></script>
 </body></html>

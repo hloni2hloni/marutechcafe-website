@@ -1,0 +1,84 @@
+/* Maru Tech Cafe — interactive home (MAR-47 / MAR-51) */
+:root{--rule:#D4CDC7}
+:focus-visible{outline-offset:3px}
+.primary:active{background:var(--pressed)}
+.no-splash #splash{display:none}
+
+/* Plugging in splash — approved preview, skippable and non-blocking */
+#splash{position:fixed;inset:0;z-index:1000;background:#F6F1EC;pointer-events:none;animation:spAuto .3s 1.9s forwards}
+#splash.dismissed{animation:none;opacity:0;transition:opacity .25s ease}
+@keyframes spAuto{to{opacity:0;visibility:hidden}}
+#splash .splash-scene{position:absolute;inset:0;background:#F6F1EC;display:grid;place-content:center;text-align:center;overflow:hidden;pointer-events:none;clip-path:circle(150%);animation:spOut .25s 1.75s forwards}
+#splash .splash-scene:before{content:"";position:absolute;inset:0;background:#fff;animation:spOpen .25s 1.75s both}
+@keyframes spOpen{from{clip-path:circle(0)}to{clip-path:circle(80%)}}
+@keyframes spOut{to{opacity:0;clip-path:circle(100%)}}
+#splash .splash-scene div{position:relative;width:144px;height:145px}
+#splash .splash-scene svg,#splash .splash-scene b,#splash .splash-scene i{position:absolute}
+#splash .splash-scene svg{overflow:visible;left:0;top:0}
+#splash .splash-scene g{animation:spRise .5s cubic-bezier(.3,.8,.6,1) both}
+@keyframes spRise{from{transform:translateY(600px)}90%{transform:translateY(6px)}}
+#splash .splash-scene i{background:#ffba64;border-radius:2px;box-shadow:0 0 8px #ff731c;animation:spFlash .32s .6s both}
+@keyframes spFlash{0%,100%{opacity:0}40%{opacity:1}}
+#splash .splash-scene b{top:172px;left:-84px;width:312px;padding:8px 0;font:700 18px/24px "Segoe UI",sans-serif;letter-spacing:.02em;animation:spShow .15s 1.25s both}
+@keyframes spShow{from{opacity:0}}
+#splash .splash-scene .icon{stroke:#7e0809;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:spFly .35s .9s both}
+@keyframes spFly{from{opacity:0;transform:translate(80px,70px) scale(.2)}to{transform:translate(var(--x),var(--y))}}
+#splash .splash-scene img{width:144px;height:auto;display:block}
+@media(prefers-reduced-motion:reduce){
+  #splash{animation:spAuto .15s .15s forwards}
+  #splash .splash-scene{animation:spOut .15s forwards}
+  #splash .splash-scene svg,#splash .splash-scene i,#splash .splash-scene b,#splash .splash-scene:before{display:none}
+}
+
+/* Interactive homepage */
+.hero-stage{display:grid;gap:24px;align-items:center;padding:32px 0}
+.hero-stage h1{margin:16px 0 12px}
+.hero-stage p{margin:0 0 16px}
+.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px 24px}
+.hero-actions .call{text-decoration:underline}
+.hero-stage-col{min-width:0}
+@media(min-width:768px){
+  .hero-stage{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+}
+
+.stage{position:relative;width:100%;aspect-ratio:4/3;background:var(--paper);border:1px solid var(--rule);border-radius:8px;overflow:hidden;touch-action:pan-y;cursor:default}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity .25s ease;touch-action:pan-y}
+.stage.is-3d canvas{opacity:1}
+.stage.is-3d{cursor:grab}
+.stage.grabbing{cursor:grabbing}
+.stage-still{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--paper);transition:opacity .25s ease;pointer-events:none}
+.stage.is-3d .stage-still{opacity:0}
+.stage-hits{position:absolute;inset:0;display:none}
+.stage.fallback .stage-hits{display:block}
+.stage-hit{position:absolute;width:22%;height:24%;min-height:0;padding:0;margin:0;background:transparent;border:0;border-radius:8px;justify-content:center}
+.stage-hit[data-open="printer"]{left:11%;top:12%}
+.stage-hit[data-open="document"]{left:67%;top:12%}
+.stage-hit[data-open="wifi"]{left:67%;top:64%}
+.stage-hit[data-open="handset"]{left:11%;top:64%}
+.stage-hit:hover{outline:2px solid var(--action)}
+
+.stage-controls{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.stage-controls button{display:flex;align-items:center;justify-content:flex-start;width:100%;min-height:48px;padding:12px;background:#fff;border:1px solid var(--rule);border-radius:8px;color:var(--ink);font:600 16px/24px "Segoe UI",sans-serif;text-align:left}
+.stage-controls button:hover{background:var(--paper);border-color:var(--action);text-decoration:underline;outline:0}
+.stage-controls button:active{background:#EFE6DC}
+.stage-controls button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.motion-toggle{display:inline-flex;align-items:center;width:auto;min-height:48px;margin-top:8px;padding:0;background:transparent;border:0;color:var(--ink);font:600 16px/24px "Segoe UI",sans-serif;text-decoration:underline}
+.motion-toggle:hover{outline:0;background:transparent}
+.motion-toggle[hidden]{display:none}
+
+#services{scroll-margin-top:16px}
+.service-links{display:flex;flex-wrap:wrap;gap:8px 24px;margin-bottom:24px}
+#services details{background:#fff;border-bottom:1px solid var(--rule)}
+#services summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px;font:600 16px/24px "Segoe UI",sans-serif;list-style:none;text-decoration:none;border-bottom:1px solid var(--rule)}
+#services summary::-webkit-details-marker{display:none}
+#services summary::after{content:"+";font-weight:700;flex:none}
+#services details[open]>summary{font-weight:700}
+#services details[open]>summary::after{content:"–"}
+#services summary:hover{text-decoration:underline}
+#services .row{padding:16px;gap:16px;border-bottom:1px solid var(--rule)}
+#services .row small{display:block;font:400 15px/22px "Segoe UI",sans-serif;letter-spacing:0;color:#595959}
+#services .row .ask{color:#595959;font-style:italic}
+#d-pbx{margin-top:32px}
+.pbx-copy{padding:16px;margin:0;border-bottom:1px solid var(--rule)}
+.pbx-link{padding:16px;margin:0}
+#branches{scroll-margin-top:16px}
