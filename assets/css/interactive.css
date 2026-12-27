@@ -31,7 +31,7 @@
 }
 
 /* Interactive homepage */
-.hero-stage{display:grid;gap:24px;align-items:center;padding:32px 0}
+.hero-stage{display:grid;gap:24px;align-items:center;padding:24px 0}
 .hero-stage h1{margin:16px 0 12px}
 .hero-stage p{margin:0 0 16px}
 .hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px 24px}
